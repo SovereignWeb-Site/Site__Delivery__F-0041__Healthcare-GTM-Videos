@@ -1,0 +1,63 @@
+1
+00:00:20,000 --> 00:00:25,440
+Dinis asks. Agents, each with its own key and role, do the work.
+
+2
+00:00:28,000 --> 00:00:31,740
+They hand it over through vaults, never in plain text.
+
+3
+00:00:38,000 --> 00:00:43,480
+It all happened on 14 December 2026, in under eight hours.
+
+4
+00:00:47,000 --> 00:00:51,940
+Every step is a commit, a message or a vault push, with a time on it.
+
+5
+00:00:57,000 --> 00:01:01,220
+From a test clip to a film signed off for YouTube and Instagram.
+
+6
+00:01:08,000 --> 00:01:11,800
+Each vault key is sealed to one agent's public key.
+
+7
+00:01:15,500 --> 00:01:20,060
+When a raw recording showed an email, the safety layer refused the push.
+
+8
+00:01:26,000 --> 00:01:29,040
+Dinis watched each version and wrote notes.
+
+9
+00:01:32,400 --> 00:01:35,540
+The editors turned every note into a change.
+
+10
+00:01:38,400 --> 00:01:41,720
+Even one wrong word in the captions was fixed.
+
+11
+00:01:45,000 --> 00:01:49,420
+And every frame is checked, so no email is ever on screen.
+
+12
+00:01:54,600 --> 00:01:58,100
+Then the way it was made became the house standard.
+
+13
+00:02:04,600 --> 00:02:09,740
+It rests on weeks of commits, licences to operate and behaviour policies.
+
+14
+00:02:16,000 --> 00:02:17,600
+We sell these teams.
+
+15
+00:02:21,000 --> 00:02:25,160
+Bring your idea, be the creative director, and talk to us.
+
+16
+00:02:28,600 --> 00:02:33,000
+Made by humans and agents, with every source on record.

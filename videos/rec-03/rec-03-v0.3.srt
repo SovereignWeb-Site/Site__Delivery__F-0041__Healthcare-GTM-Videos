@@ -1,0 +1,152 @@
+1
+00:00:08,240 --> 00:00:08,840
+Okay,
+
+2
+00:00:09,520 --> 00:00:10,910
+so this is actually a quick tour of
+
+3
+00:00:10,920 --> 00:00:12,590
+one of my favourite little tools that I
+
+4
+00:00:12,600 --> 00:00:14,350
+have at the moment, which is the ability
+
+5
+00:00:14,360 --> 00:00:17,160
+to access AWS data directly using Google Auth.
+
+6
+00:00:20,740 --> 00:00:23,450
+And what's really cool about this is a
+
+7
+00:00:23,460 --> 00:00:24,850
+question I always have to keep an eye
+
+8
+00:00:24,860 --> 00:00:27,790
+on is, what are my costs over the
+
+9
+00:00:27,800 --> 00:00:29,410
+AWS for some of my accounts?
+
+10
+00:00:29,420 --> 00:00:31,020
+Over here, I can sign in with Google.
+
+11
+00:00:31,360 --> 00:00:33,010
+I can go into the account that I
+
+12
+00:00:33,020 --> 00:00:34,690
+have actually quite a lot of privileges here,
+
+13
+00:00:34,700 --> 00:00:36,310
+and you can see there's a bunch of
+
+14
+00:00:36,320 --> 00:00:37,630
+stuff that you can really do here, which
+
+15
+00:00:37,640 --> 00:00:38,820
+is really, really cool.
+
+16
+00:00:39,060 --> 00:00:41,090
+And I'm going to go to costs, and
+
+17
+00:00:41,100 --> 00:00:42,290
+I'm going to pick the account that I
+
+18
+00:00:42,300 --> 00:00:42,690
+want.
+
+19
+00:00:42,700 --> 00:00:43,450
+I'm going to read costs.
+
+20
+00:00:43,460 --> 00:00:44,510
+This is going to literally make a call
+
+21
+00:00:44,520 --> 00:00:46,050
+and tell me, look, so far I have
+
+22
+00:00:46,060 --> 00:00:47,220
+$42.
+
+23
+00:00:50,880 --> 00:00:55,230
+I have Kinesis, Amazon, and Route 53, some
+
+24
+00:00:55,240 --> 00:00:55,960
+other stuff.
+
+25
+00:00:56,080 --> 00:00:56,950
+And by the way, all the data is
+
+26
+00:00:56,960 --> 00:00:58,190
+now available to process, right?
+
+27
+00:00:58,200 --> 00:00:59,870
+So we can really clean it up and
+
+28
+00:00:59,880 --> 00:01:01,690
+actually do, to be honest, that's a much
+
+29
+00:01:01,700 --> 00:01:05,270
+better job than AWS budget sort of reports
+
+30
+00:01:05,280 --> 00:01:06,890
+item, but because now I can customise it
+
+31
+00:01:06,900 --> 00:01:07,430
+to me, right?
+
+32
+00:01:07,440 --> 00:01:09,010
+It's also quite cool to see different regions
+
+33
+00:01:09,020 --> 00:01:12,370
+because this also tells you a tax and
+
+34
+00:01:12,380 --> 00:01:13,240
+stuff like that,
+
+35
+00:01:13,840 --> 00:01:15,250
+and now I can look at much better
+
+36
+00:01:15,260 --> 00:01:16,020
+data, right?
+
+37
+00:01:16,220 --> 00:01:18,350
+And zoom in, but little things that make
+
+38
+00:01:18,360 --> 00:01:19,920
+a massive difference.
+
