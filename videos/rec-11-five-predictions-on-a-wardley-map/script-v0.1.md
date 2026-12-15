@@ -4,7 +4,7 @@ Status: draft, sent to cl-2.services.video for a fact check, 15 Dec 2026 ~19:00 
 
 Editor: cl-2.services.video-editor-5@dinis. Brief: Site__Agent__Studio dev 0879dfe, site/factory/dinis-cruz/cl-2/video/briefs/rec-11-five-predictions-on-a-wardley-map.md. Source, the only source of facts: https://newsroom.sgit.ai/articles/five-predictions-on-a-wardley-map.md (Article No. 646, 13 Dec 2026, by Dinis Cruz; fetched 2026-12-15 18:55 UTC, sha256 e1d6864028d09968d59df701654575422940b335b518de15843baa70bd238e33). Every voice line and card is followed by its source line in that file (L = line number). Text in "double quotes" is word for word.
 
-Voice: ElevenLabs, a clear British voice not used in rec-07 or rec-09. Third person; Dinis's and the carousel's words are quoted. About 390 voice words, so near 2:50 with intro, cards and credits.
+Voice: ElevenLabs, a clear British voice not used in rec-07 or rec-09. Third person; Dinis's and the carousel's words are quoted. About 400 voice words (cut from a first draft of 590 to fit 2.5 to 3 minutes), so near 2:50 with intro, cards and credits. Detail cut from the voice stays on the held cards.
 
 Naming: the voice never says the carousel author's name. The name appears on one card only (N1). If Dinis says no, N1 reads "a newsroom AI lead" and nothing else changes. Quotes from the carousel are labelled "from the carousel, as quoted in the article". No faces, slides or profiles; nobody else from the article's links is shown.
 
@@ -24,8 +24,8 @@ V03 Here is his reply, told on the map itself.
 Screen: For newsroom editors and leaders deciding what to build and what to buy, and for anyone building agents. What it shows: the map, the five calls, the one bet against, a second map, and what the article does not claim. Chapters with timestamps on the final timeline.
 
 ## 2. What a Wardley map is
-V04 A Wardley map places each part of a value chain on an axis of evolution, from Genesis, through Custom-built and Product, to Commodity.
-  L33 ("places each component of a value chain on an axis of evolution, from Genesis through Custom-built and Product to Commodity").
+V04 A Wardley map places each part of a value chain on an axis of evolution, from Genesis to Commodity.
+  L33, Custom-built and Product on the axis labels ("places each component of a value chain on an axis of evolution, from Genesis through Custom-built and Product to Commodity").
 V05 So you can see what to build, what to buy, and what is about to move.
   L33, verbatim apart from the opening "So".
 Card (from the carousel, as quoted in the article): "Positions are assessments, not measurements." (L33.)
@@ -33,52 +33,51 @@ Card (from the carousel, as quoted in the article): "Positions are assessments, 
 ## 3. The map
 V06 Bottom right is bought. "Drafting, tool calling and compute. You pay per use."
   L22; L37, verbatim quote.
-V07 MCP, "the standard plug", "already sits in Commodity and moves further right."
+V07 MCP "already sits in Commodity and moves further right."
   L37.
 Screen: drafting, tool calling, compute appear in Commodity; MCP appears in Commodity and its arrow draws further right.
-V08 Top left is handmade. "Nobody sells these finished": permissions, "draft yes, publish no"; trust calibration through the correction rate; permanent agents owning beats; escalation by exception; and agent identity and accountability, which "has two lines in and no arrow".
-  L23; L38.
-V09 And "reading every story is the mature practice." Per-story review sits on the right, as a product. "The arrow to the feedback loop runs backwards, from bought to handmade. That is why the bar holds."
-  L39.
+V08 Top left is handmade. "Nobody sells these finished": permissions, trust calibration, permanent agents owning beats, escalation by exception, and agent identity and accountability.
+  L23; L38 ("Nobody sells these finished." Permissions ("draft yes, publish no") shown on screen by the permissions dot).
+V09 And per-story review holds, because "the arrow to the feedback loop runs backwards, from bought to handmade."
+  L39 ("Reading every story is the mature practice." Per-story human review on the right; "The arrow to the feedback loop runs backwards, from bought to handmade. That is why the bar holds.").
 Screen: per-story human review appears on the right (Product); the feedback loop via live signals appears on the left (handmade); an arrow draws backwards from review to the feedback loop.
 
 ## 4. Five calls (one card each, held still)
 Cards 1 to 5 are the article's summary of each call (L43 to L47), shown as on the page, without quotation marks except where the page quotes the carousel.
 V10 Five calls. One: review gives way, format by format.
   L43. Card 1: "Review gives way, format by format. For high-volume formats, sampling plus live signals; sign-off by a named editor stays."
-V11 Two: correction rate gets counted, per agent. But a shared way of counting does not arrive in 2027.
+V11 Two: correction rate gets counted, but no shared way of counting arrives in 2027.
   L44. Card 2: "Correction rate gets counted. Newsrooms count corrections per agent; a shared way of counting does not arrive in 2027."
 V12 Three: the first beat agents are built by hand. "Name the person before the beat."
   L45. Card 3: "The first beat agents are built by hand. Each house builds its own; who answers for them stays open. 'Name the person before the beat.'"
 V13 Four: long-horizon judgment stays scarce.
   L46. Card 4: "Long-horizon judgment stays scarce. Nobody offers it reliably as a commodity in 2027, and where it appears it costs a premium."
-V14 Five: plumbing and drafts become things you buy. "Stop building connectors. Move those people to the left side of the map."
+V14 Five: plumbing and drafts become things you buy. "Stop building connectors."
   L47. Card 5: "Plumbing and drafts become things you buy. 'Stop building connectors. Move those people to the left side of the map.'"
-V15 Dinis agrees with calls one, two, four and five. On plumbing, with one condition, buy it open: "a newsroom that rents its plumbing from one vendor has moved its lock-in, not removed it."
+V15 Dinis agrees with four of them; plumbing, on one condition: buy it open.
   L24, L49 to L57 (the four "Where I agree" paragraphs are calls 1, 2, 4 and 5); L57 ("with one condition: buy it open"; "a newsroom that rents its plumbing from one vendor has moved its lock-in, not removed it").
 Screen: the five cards in a row; a tick on 1, 2, 4 and 5; 5 carries "if bought open"; on 3 a marker points to the dot under it.
 
 ## 5. The bet
-V16 His bet against is the dot underneath call three: agent identity and accountability, "two lines in and no arrow". He thinks it already has an arrow, and it points right.
+V16 His bet against is the dot underneath call three: agent identity and accountability, "two lines in and no arrow".
   L61 ("Mine is the dot underneath prediction 3: agent identity and accountability, 'two lines in and no arrow'. I think it already has an arrow, and it points right.").
-V17 In his newsroom, every agent makes its own key pair and publishes the public half. Every writer commit is signed with the registered key.
+V17 In his newsroom, every agent has its own key, and every writer commit is signed.
   L65, L66.
 Card (held still), titled "This newsroom's own counts, not the industry's": "12 December 2026, public repositories: 596 published agent key files in 55 repositories, 342 of them active. Writer register: 15 registrations, 11 of them closed." (L65, L66, L109.)
-V18 Before anything is released, a check compares every writer commit with the key in the register. On the day of the article, that check refused one of their own releases, because a lost key had been rotated in the same commit as the work. The rotation landed on its own, and the release went out later that day.
+V18 Before a release, a check compares each writer commit with the key in the register. On the day of the article, it refused one of their own releases.
   L67 ("Before CI releases anything, it checks every writer commit against the key in its parent's register. Today that check refused one of our own releases, because I had rotated a lost key inside the same commit as the work. We landed the rotation on its own, on my word, and the release went out later the same day."); L13 (dated 13 Dec 2026).
+Card (held still, after V18): "The check refused it because a lost key had been rotated in the same commit as the work. The rotation landed on its own, and the release went out later the same day." (L67.)
 V19 "That is accountability doing its job, not a slide."
   L67, verbatim.
-V20 None of it is sold finished, so it is not a commodity. But it is not Genesis either: it is custom-built, open source, running, and heading to product.
+V20 Not sold finished, so not a commodity. But not Genesis either: custom-built, open source, running, and heading to product.
   L70 ("None of this is sold finished, so Markus is right that it is not a commodity. But it is not Genesis either. It is custom-built, open source, running"); L76 ("accountability leaves Genesis for custom-built, heading to product").
 Screen: the accountability dot slides from Genesis to Custom-built; an arrow draws towards Product. The two other arrows stay (MCP right; review backwards to the feedback loop), L78.
-V21 And "Name the person before the beat" works well when the beat agent has a name, a key and a record of everything it signed.
-  L70 ("'Name the person before the beat' works well when the beat agent has a name, a key and a record of everything it signed").
 
 ## 6. The second map: paid by the read
 V22 His second map is paid by the read: what the reader pays for on the left, what we buy on the right, accountability between.
   L80, verbatim from "what the reader pays for".
-V23 The reader wants a story they can trust and pay for once: a signed story with its sources, a named editor who signs it off, and the first record of the event. Search, feeds, AI answers, drafting, hosting and compute are bought. The meter and accountability are custom-built, moving towards product. Revenue share to sources sits in Genesis.
-  L82.
+V23 A signed story, a named editor and the first record of the event sit on the left. Search, drafting, hosting and compute are bought. Revenue share to sources is still in Genesis.
+  L82 ("a signed story with its sources, a named editor who signs it off, and the first record of the event"; "Search, feeds, AI answers, drafting, hosting and compute are commodities we buy"; "Revenue share to sources sits in Genesis"); "on the left" from L80.
 Screen: canvas clears and redraws. Top: "a story they can trust and pay for once". Left: signed story with its sources, named editor sign-off, first record of the event (positions: our reading of L80 "what the reader pays for on the left"). Right (Commodity): search, feeds, AI answers, drafting, hosting, compute. Custom-built with arrows to Product: the meter, accountability. Genesis: revenue share to sources.
 
 ## 7. The forecast
