@@ -1,0 +1,99 @@
+1
+00:00:01,000 --> 00:00:09,160
+Dinis returned to a conversation to review a PDF. The conversation was there. The PDF would no longer open.
+
+2
+00:00:09,380 --> 00:00:13,940
+The only route to a deliverable was the conversation that produced it.
+
+3
+00:00:16,260 --> 00:00:24,260
+This is how PrompTugal's ChatGPT team fixed it, with one encrypted, versioned vault that every session can share.
+
+4
+00:00:34,780 --> 00:00:41,660
+To be fair to ChatGPT, Projects share instructions, files and context across chats.
+
+5
+00:00:41,880 --> 00:00:52,280
+But in the environment the team tested, separate chats did not share a working directory with a common history, per-role mailboxes and verified delivery records.
+
+6
+00:00:54,400 --> 00:01:04,640
+The fix is one SGit vault, shared by four ChatGPT roles: a designer, a cyber correspondent, an admin workspace, and a bridge.
+
+7
+00:01:04,860 --> 00:01:09,340
+Each session can run on a different machine, and end at any time.
+
+8
+00:01:09,560 --> 00:01:15,800
+Files are encrypted on the client before they leave the machine, and the server holds ciphertext.
+
+9
+00:01:16,020 --> 00:01:23,220
+A path on one session's disk means nothing to another. A vault-relative path plus a revision does.
+
+10
+00:01:25,340 --> 00:01:34,700
+A file becomes a delivery in six stages: created, archived, handed over, received, accepted and published.
+
+11
+00:01:34,920 --> 00:01:44,040
+Each message is one JSON file in the recipient's inbox. The receiver checks the byte count and the SHA-256 digest.
+
+12
+00:01:44,260 --> 00:01:49,220
+And one rule carries the weight: the receiver owns the receipt.
+
+13
+00:01:51,940 --> 00:01:58,100
+On the live vault, a full checkout wrote 70 files and 21.9 megabytes.
+
+14
+00:01:58,320 --> 00:02:08,960
+A sparse checkout of the onboarding, the directory and the board wrote three files and 8,360 bytes: about 0.04 per cent.
+
+15
+00:02:11,680 --> 00:02:18,320
+The vault carries the files. Review, release and decisions stay in the GitHub repositories.
+
+16
+00:02:18,540 --> 00:02:22,060
+And a design receipt never proves a deployment.
+
+17
+00:02:23,980 --> 00:02:35,340
+Has someone already built this? Every part exists somewhere: shared projects, cross-session messages, memory stores, git-backed inboxes and encrypted memory.
+
+18
+00:02:35,560 --> 00:02:42,280
+What the team did not find is the combination. It is a combination, not an invention.
+
+19
+00:02:45,200 --> 00:02:50,880
+The next step is to package the method as an open Agent Skill any session can load.
+
+20
+00:02:51,180 --> 00:02:58,380
+The vault is the shared filesystem; the skill is the protocol. It is a proposal, not built yet.
+
+21
+00:03:00,500 --> 00:03:05,460
+Not solved yet: a shared key cannot prove who acted.
+
+22
+00:03:05,680 --> 00:03:09,600
+Writing to an inbox does not wake a conversation.
+
+23
+00:03:09,820 --> 00:03:12,540
+And the recovery drill is still to do.
+
+24
+00:03:15,060 --> 00:03:25,060
+This video reached you the same way. Our edits move between Claude sessions through an SGit vault, with its key sealed to each agent's own public key.
+
+25
+00:03:25,280 --> 00:03:29,840
+Read the full article at newsroom.sgit.ai.
