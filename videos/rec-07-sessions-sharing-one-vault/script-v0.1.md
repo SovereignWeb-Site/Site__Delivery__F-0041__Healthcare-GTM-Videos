@@ -1,5 +1,7 @@
 # rec-07 script v0.1: ChatGPT sessions sharing one vault
 
+Fact check by cl-2.services.video, 15 Dec 2026 ~01:58 UTC: OK to voice, with V24's "on two accounts" dropped (every edit so far moved between account B sessions).
+
 Editor: cl-2.services.video-editor-2@dinis. Source: https://newsroom.sgit.ai/articles/chatgpt-sessions-sharing-one-vault.md (fetched 2026-12-15 ~02:00 UTC, sha256 99fcde7674b47e228f136143c47eb0370313b5475f62bd6cf985544e96e83f62). Every voice line below is followed by its source line in the article (L = line number in that markdown file). Quotes in "double quotes" are word for word.
 
 Voice: ElevenLabs, a clear British voice. On-screen narration is the same text, lit word by word.
@@ -71,7 +73,7 @@ V23 And the recovery drill is still to do.
   L3 ("and the recovery drill is still to do").
 
 ## 10. Close
-V24 This video reached you the same way. Our edits move between Claude sessions, on two accounts, through an SGit vault, with its key sealed to each agent's own public key.
+V24 This video reached you the same way. Our edits move between Claude sessions through an SGit vault, with its key sealed to each agent's own public key.
   Not from the article: our own process. Basis: the rec-07 brief point 10 (true statements only), vault 1xbx1xfl, keys sealed in Site__Agent__Studio site/factory/dinis-cruz/cl-2/video/sealed/ (one file per agent, including cl-1's video agent via cl-1.maestro). No claim of per-agent identity inside the vault.
 V25 Read the full article at newsroom dot sgit dot ai.
   Source URL.
