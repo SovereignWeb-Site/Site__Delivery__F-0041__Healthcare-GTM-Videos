@@ -1,6 +1,6 @@
 # rec-09 script v0.1: From capital to talent
 
-Status: draft for fact check by cl-2.services.video. No voice generated yet.
+Status: fact checked by cl-2.services.video, 15 Dec 2026 ~14:23 UTC: approved with two changes, both made (V07 wording from L47; V13 now L78 verbatim) and the L32 card shown without quotation marks. No voice generated yet.
 
 Editor: cl-2.services.video-editor-2@dinis. Brief: Site__Agent__Studio dev dae2e92, site/factory/dinis-cruz/cl-2/video/briefs/rec-09-from-capital-to-talent.md. Source, the only source of facts: https://newsroom.sgit.ai/articles/from-capital-to-talent.md (Article No. 655, 14 Dec 2026, by Dinis Cruz; fetched 2026-12-15 ~14:20 UTC, sha256 73668903f731e7678f42d6d1f69756477ae2af9bda9919e22a423516b4a5ab3a). Every voice line and every on-screen card is followed by its source line in that markdown file (L = line number). Quotes in "double quotes" are word for word.
 
@@ -13,7 +13,7 @@ V01 "For a long time, building anything needed capital first," to pay for people
   L3 ("For a long time, building anything needed capital first, to pay for people and things, with real risk").
 V02 So the value went to capital, and for a long time that was rational.
   L3 ("So the value went to capital"); L21 ("for a long time it was rational").
-Screen: the balance scale, its pan heavy with coins. Card: "Capital carried the risk, and was paid a return for taking it." (L32: "There was real risk, and capital was paid a return for taking it").
+Screen: the balance scale, its pan heavy with coins. Card, a paraphrase, no quotation marks: Capital carried the risk, and was paid a return for taking it. (L32: "There was real risk, and capital was paid a return for taking it").
 
 ## Intro slide (who, why, chapters)
 V03 This is Dinis Cruz's case for building first, with agents, and raising after.
@@ -30,7 +30,7 @@ V05 Open source shows it at scale.
 V06 A Harvard Business School working paper, in January 2024, estimated its value at about 8.8 trillion dollars, against 4.15 billion to write it.
   L46 ("estimated the demand-side value of open source at about $8.8 trillion, against $4.15 billion to write it").
 Card: "About $8.8 trillion: demand-side value of open source. An estimate (HBS working paper, January 2024), range $2.59tn to $13.18tn. Firms would spend 3.5 times more on software without it." (L46, L106.)
-V07 In 2014, after Heartbleed, OpenSSL was reported to receive about 2,000 dollars a year in donations.
+V07 When Heartbleed was found in 2014, OpenSSL's foundation said it received about 2,000 dollars a year in donations.
   L47 ("when the Heartbleed bug was found in 2014, the OpenSSL Software Foundation's president said it received about $2,000 a year in donations"); L107 ("as reported at the time").
 Card: "About $2,000 a year in donations, one full-time staff member. Reported in 2014; its funding has changed since." (L47, L107.) No names.
 Card: "January 2021: Elastic changed the licences of Elasticsearch and Kibana, citing AWS." (L48.) No names.
@@ -49,8 +49,8 @@ V11 Agents change the order. The professional who has the problem, and often the
   L3, verbatim.
 V12 "For capital, people are a cost; for talent, they are the asset."
   L3, verbatim.
-V13 So use AI to empower people, with each person leading a team of agents.
-  L78 ("Use AI to empower people, not to replace them"); L80 ("each leading a team of agents").
+V13 "Use AI to empower people, not to replace them."
+  L78, verbatim.
 Screen: WebGL, coins dissolve into figures; one person with a small team of agent dots.
 
 ## 6. Build first, raise after
@@ -83,6 +83,5 @@ Screen: the article URL, then the credits graph.
 - Names of the OpenSSL president and the Elastic founder (the article does not give them), and the Elastic founder's quote (kept off to avoid quoting an unnamed person).
 
 ## Points for the fact check
-- V07 says "was reported to receive" for the OpenSSL figure; the article attributes it to the foundation's president in 2014.
 - V10 and V13 paraphrase Dinis in the third person; the source words are given under each.
 - V14 shortens the songwriting line; the full line is in L86.
