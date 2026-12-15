@@ -1,0 +1,144 @@
+1
+00:00:01,500 --> 00:00:03,170
+Can I share the things you publish?
+
+2
+00:00:03,860 --> 00:00:06,590
+It is a question Dinis Cruz gets quite regularly.
+
+3
+00:00:07,280 --> 00:00:10,790
+This short video is for anyone who wants to reuse his work:
+
+4
+00:00:11,240 --> 00:00:15,860
+what you can do, the one thing he asks, and why the licence matters.
+
+5
+00:00:17,102 --> 00:00:22,212
+The answer is yes. Everything he creates is released under the Apache License
+
+6
+00:00:22,162 --> 00:00:29,542
+2.0 for code, or Creative Commons Attribution 4.0 for text, images and data.
+
+7
+00:00:30,693 --> 00:00:36,983
+You can copy it, share it, sell it, remix it, modify it, translate it, use
+
+8
+00:00:36,933 --> 00:00:40,553
+it at work, and put your own version under your own terms.
+
+9
+00:00:41,124 --> 00:00:45,534
+Creative Commons lets you copy and redistribute the material in any medium
+
+10
+00:00:45,484 --> 00:00:48,474
+or format, for any purpose, even commercially.
+
+11
+00:00:49,324 --> 00:00:53,854
+Apache grants a perpetual, worldwide, royalty-free, irrevocable licence
+
+12
+00:00:53,804 --> 00:00:56,764
+to reproduce it and prepare derivative works.
+
+13
+00:00:57,328 --> 00:00:59,138
+The part that surprises people:
+
+14
+00:00:59,848 --> 00:01:02,958
+your changes are yours, to license as you choose.
+
+15
+00:01:03,608 --> 00:01:06,998
+You can build a closed, commercial product on Apache code.
+
+16
+00:01:07,588 --> 00:01:10,228
+The original stays open, with its credit.
+
+17
+00:01:11,415 --> 00:01:13,685
+Both licences rest on attribution.
+
+18
+00:01:14,515 --> 00:01:18,765
+Give appropriate credit, provide a link to the licence, and indicate if
+
+19
+00:01:18,715 --> 00:01:22,395
+changes were made. Keep the original notices.
+
+20
+00:01:23,048 --> 00:01:28,738
+What you cannot do: remove the credit or claim the original as yours, use
+
+21
+00:01:28,688 --> 00:01:33,568
+his name to endorse your version, or lock others out of the original.
+
+22
+00:01:34,732 --> 00:01:40,762
+Copyright is automatic. Since the Berne Convention of 1886, no formality
+
+23
+00:01:40,712 --> 00:01:46,162
+is needed. Without a licence, no one may reproduce, distribute or build
+
+24
+00:01:46,112 --> 00:01:47,052
+on the work.
+
+25
+00:01:47,488 --> 00:01:52,558
+So people who see any risk in sharing make the logical, risk-averse choice,
+
+26
+00:01:52,508 --> 00:01:59,298
+and do nothing. In 2015, GitHub found only about one in five public repositories
+
+27
+00:01:59,248 --> 00:02:00,248
+had a licence.
+
+28
+00:02:01,575 --> 00:02:05,485
+Free software: GNU, announced in 1983.
+
+29
+00:02:06,475 --> 00:02:12,125
+The term open source: 1998. Apache 2.0:
+
+30
+00:02:12,075 --> 00:02:18,565
+2004. Creative Commons released its first licences in 2002, and version
+
+31
+00:02:18,515 --> 00:02:25,765
+4.0 in 2013. By the end of 2023, Creative Commons estimated over two and
+
+32
+00:02:25,715 --> 00:02:29,395
+a half billion pieces of CC-licensed content.
+
+33
+00:02:30,526 --> 00:02:33,276
+It is a business strategy, not a charity:
+
+34
+00:02:33,886 --> 00:02:38,276
+the more people copy and build on the work, with a reference back, the more
+
+35
+00:02:38,226 --> 00:02:43,236
+the source is worth. So yes: copy it, sell it, remix it.
+
+36
+00:02:43,566 --> 00:02:45,126
+Just say where it came from.
+
