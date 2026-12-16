@@ -10,7 +10,7 @@ Training, demonstration and explanation videos on our healthcare and go-to-marke
 - Media (not in Git): public SGit vault `1xbx1xfl` on https://dev.send.sgraph.ai, under `recordings/<video>/`. Read-only access and the key record: `site/factory/dinis-cruz/cl-2/video/vaults.json` in SovereignWebsite/Site__Agent__Studio. Write keys go only by PKI.
 - Raw recordings stay in a private intake vault and never come here.
 
-## Videos (as at 16 Dec 2026 09:55 UTC)
+## Videos (as at 16 Dec 2026 12:12 UTC)
 
 | Video | Subject | State |
 |---|---|---|
@@ -20,10 +20,12 @@ Training, demonstration and explanation videos on our healthcare and go-to-marke
 | [rec-05-yes-you-can-copy-it](videos/rec-05-yes-you-can-copy-it/) | The article "Yes, you can copy it" | v1.0 live since 15 Dec 13:00 UTC: YouTube [RhIegyrt4Ww](https://www.youtube.com/watch?v=RhIegyrt4Ww) and [uRUFJ7xtH5I](https://www.youtube.com/watch?v=uRUFJ7xtH5I), Shorts [g_ULnfI92ks](https://www.youtube.com/shorts/g_ULnfI92ks) and [AGq1dDM-bv8](https://www.youtube.com/shorts/AGq1dDM-bv8), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538589460037505025), [Instagram](https://www.instagram.com/reel/Dg-Fz9xo5HJ/) |
 | [rec-06-knee-vr-mvp](videos/rec-06-knee-vr-mvp/) | The Knee VR MVP | v1.0 live since 16 Dec 09:30 UTC: YouTube [z2CaXIsJdSY](https://www.youtube.com/watch?v=z2CaXIsJdSY) and [SRJcvqizTWI](https://www.youtube.com/watch?v=SRJcvqizTWI), Shorts [0C127aDrbE0](https://www.youtube.com/shorts/0C127aDrbE0) and [rw-1ACeYdT4](https://www.youtube.com/shorts/rw-1ACeYdT4), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538898850023915520), [Instagram](https://www.instagram.com/reel/DhASaT_hLiU/) |
 | [rec-07-sessions-sharing-one-vault](videos/rec-07-sessions-sharing-one-vault/) | The article "ChatGPT sessions sharing one vault" | v1.0 live since 15 Dec 16:00 UTC: YouTube [28-USp_z_MU](https://www.youtube.com/watch?v=28-USp_z_MU) and [afg57Ed5ANg](https://www.youtube.com/watch?v=afg57Ed5ANg), Shorts [FmA56H_y76o](https://www.youtube.com/shorts/FmA56H_y76o) and [PfFBKX2Bkus](https://www.youtube.com/shorts/PfFBKX2Bkus), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538634462872506368), [Instagram](https://www.instagram.com/reel/Dg-aIcuQLrm/) |
-| [rec-08-abp-and-licence-to-operate](videos/rec-08-abp-and-licence-to-operate/) | ABP and the licence to operate | v1.0 checked clean (Gemini removed); slot proposed 16 Dec 11:00 UTC |
+| [rec-08-abp-and-licence-to-operate](videos/rec-08-abp-and-licence-to-operate/) | ABP and the licence to operate | v1.0 live since 16 Dec 11:50 UTC: YouTube [YzQId6Oa9-o](https://www.youtube.com/watch?v=YzQId6Oa9-o) and [zIE3RIUbawo](https://www.youtube.com/watch?v=zIE3RIUbawo), Shorts [jNveVHkc-iI](https://www.youtube.com/shorts/jNveVHkc-iI) and [5vP9Tmtv5hQ](https://www.youtube.com/shorts/5vP9Tmtv5hQ), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538934120446590976), [Instagram](https://www.instagram.com/reel/DhAifi9BODf/) |
 | [rec-09-from-capital-to-talent](videos/rec-09-from-capital-to-talent/) | The article "From capital to talent" | script v0.1 checked; in production |
 | rec-10-health-check-template | The Health check template | script v0.1 checked; in production |
 | rec-11-five-predictions-on-a-wardley-map | The article "Five predictions on a Wardley map" | v0.1 checked clean; with Dinis for review |
+| rec-12-it-was-not-ai-that-took-the-musicians-money | The article "It was not AI that took the musicians' money" | script checked; assets made; in production |
+| rec-13-a-thousand-versions-of-a-song | The article "A thousand versions of a song" | script checked; assets made; in production |
 
 In each list, the first YouTube link is the agent channel and the second is Dinis's. Every slot waits on Dinis's yes in the social agent's session. rec-01 was a test recording, removed from the vault on Dinis's word (it stays in the vault history).
 
