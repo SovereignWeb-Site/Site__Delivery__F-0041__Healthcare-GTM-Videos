@@ -13,16 +13,16 @@ People: as in v0.2 (named only as the article names them; the composer, the musi
 L01 (The question) Is AI taking musicians' work? Three stops: the machines before AI, where the money went, and what a musician can become.
 [A: "isn't Suno taking musicians' work?". Intro card: "For anyone who makes, sells or loves music", the three stops, chapters.]
 
-L02 (The answer first) Here is the punchline, from Dinis Cruz's article: technology changed who plays the parts, and capital decided who gets paid.
+L02 (The answer first) The answer, from Dinis Cruz's article: technology changed who plays the parts, and capital decided who gets paid.
 [A abstract: "technology changed who plays the parts, and capital decided who gets paid."]
 
-L03 (Machines before) In 1982, Marvin Gaye's "Sexual Healing" is described as the first hit single built on the Roland TR-808. That May, the UK Musicians' Union voted for a ban on synthesisers and drum machines. Accounts say it was barely enforced. The machines became instruments.
-[As v0.2 L02. Second card, not spoken: "Technology also sparks creativity": Springsteen, Nebraska, on a four-track cassette at home (January 1982); Nirvana, Bleach, $606.17 (the commonly reported figure).]
+L03 (Machines before) In 1982, Marvin Gaye's "Sexual Healing" is described as the first hit single built on the Roland TR-808. That May, the UK Musicians' Union voted for a ban on synthesisers and drum machines. The machines became instruments.
+[As v0.2 L02; "Accounts say it was barely enforced" moves to the card. Second card, not spoken: "Technology also sparks creativity": Springsteen, Nebraska, on a four-track cassette at home (January 1982); Nirvana, Bleach, $606.17 (the commonly reported figure).]
 
 L04 (Who AI touches first) Dinis thinks AI touches the same work first: session and library music. At their June peak, fully AI-generated tracks were over half of Deezer's new uploads, yet only 1% to 3% of streams, by Deezer's own figures.
 [As v0.2 L03, "And that work is being flooded" cut. Cards as v0.2.]
 
-L05 (Where the money went) The money story is older. Payola hearings in 1960. $30.75 million of payola settlements from four labels in 2005 and 2006. In 2024, three labels held about 70% of recorded music. In 2023, a UK musician's average income from music was £20,700.
+L05 (Where the money went) The money story is older. Payola hearings in 1960. $30.75 million of payola settlements from four labels in 2005 and 2006. In 2024, three labels held about 70% of recorded music. In 2023, a UK musician's average music income was £20,700.
 [As v0.2 L04; "The bigger story is capital" becomes "The money story is older" since the punchline is now L02. Cards as v0.2.]
 
 L06 (What Suno changes) In 2024, Sony, Universal and Warner sued Suno. In 2025, Warner settled and became a partner. Suno changes the cost of a draft. Not who chooses, who plays, or who people connect with.
@@ -34,11 +34,11 @@ L07 (The musician as producer) Dinis Cruz's counter-argument: AI can make more m
 L08 (Platforms and fans) Platforms treat musicians as disposable: Spotify removed over 75 million spammy tracks in a year. Yet fans are more than listeners: super listeners are about 2% of an artist's monthly listeners, and over 18% of the streams.
 [A as v0.2 L07 and L09. Cards: an AI band passed a million monthly listeners; "Spotify disputes the ghost-artist reports"; Spotify's own Fan Study.]
 
-L09 (The industry he would like) With agents, a band can know its fans by town, at low cost. The flow he would like to see: an idea, researched with agents. Many versions. One chosen. Played by people. And a fair share, per play, per read, per gig.
+L09 (The industry he would like) With agents, a band can know its fans by town. His flow: an idea, researched with agents. Many versions. One chosen. Played by people. And a fair share, per play, per read, per gig.
 [As v0.2 L09 last sentence and L10. Five-step card.]
 
-L10 (What it does not claim) What it does not claim: AI will cost some people work, as it did in the 1980s. And none of Dinis's songs has been played live yet. That is the next step.
-[As v0.2 L11.]
+L10 (What it does not claim) What it does not claim: AI will cost some people work, as it did in the 1980s. And none of Dinis's songs has been played live yet.
+[As v0.2 L11; "That is the next step, not a result" on the card.]
 
 L11 (Close) Technology changed who plays. Dinis argues capital decided who gets paid. Read the full article on the SGit Newsroom, and watch the follow-up: "A thousand versions of a song".
 [A: "Technology always had an impact on musicians. I would argue the bigger impact was always the drive of capital."; abstract as L02. Continued by "A thousand versions of a song" (rec-13).]
