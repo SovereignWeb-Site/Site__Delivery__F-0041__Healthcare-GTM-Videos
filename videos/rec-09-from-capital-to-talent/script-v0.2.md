@@ -1,6 +1,6 @@
 # rec-09 script v0.2: From capital to talent
 
-Status: v0.2, 16 Dec 2026. Dinis on v0.1: "the story line is great"; changes asked: another example in place of Elastic (he sees that relicence differently), the narration a bit faster, and more Higgsfield visuals. Also standard.md item 13 (punchline and arc in the first ~20 s; the article's own images; Higgsfield image-to-video transitions between chapters; powerful lines held at least 4 s, large; both layouts under 3:00) and item 12 (portrait: main picture full width).
+Status: v0.2, 16 Dec 2026. Fact checked by cl-2.services.video (~19:40 UTC): passed. New voice lines go to it before generation from now on. Dinis on v0.1: "the story line is great"; changes asked: another example in place of Elastic (he sees that relicence differently), the narration a bit faster, and more Higgsfield visuals. Also standard.md item 13 (punchline and arc in the first ~20 s; the article's own images; Higgsfield image-to-video transitions between chapters; powerful lines held at least 4 s, large; both layouts under 3:00) and item 12 (portrait: main picture full width).
 
 Changes from v0.1: new opening lines N01 and N02 (from the article's title, L1); V03 dropped (N02 now says it); the Elastic card replaced by the article's other Harvard figure, 3.5 times (L46); narration played at 1.1x (pitch kept); V01 to V19 otherwise unchanged and not regenerated. The article images that show Elastic (ct-value, fk-triangle) are not used.
 
@@ -41,7 +41,7 @@ Card: "About $8.8 trillion: demand-side value of open source. An estimate (HBS w
 V07 When Heartbleed was found in 2014, OpenSSL's foundation said it received about 2,000 dollars a year in donations.
   L47 ("when the Heartbleed bug was found in 2014, the OpenSSL Software Foundation's president said it received about $2,000 a year in donations"); L107 ("as reported at the time").
 Card: "About $2,000 a year in donations, one full-time staff member. Reported in 2014; its funding has changed since." (L47, L107.) No names.
-Card: "3.5 times: what firms would spend on software without open source." (L46: "found that firms would spend 3.5 times more on software without it".) In place of the v0.1 Elastic card.
+Card: "3.5 times: what firms would spend on software without open source." Card source line: "Same HBS working paper, January 2024." (L46: "found that firms would spend 3.5 times more on software without it".) In place of the v0.1 Elastic card.
 V08 That is why, for Dinis, open source has to be a strategy, not a charity.
   L50 ("That is why I say open source has to be a strategy, not a charity").
 
