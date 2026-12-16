@@ -10,7 +10,7 @@ Training, demonstration and explanation videos on our healthcare and go-to-marke
 - Media (not in Git): public SGit vault `1xbx1xfl` on https://dev.send.sgraph.ai, under `recordings/<video>/`. Read-only access and the key record: `site/factory/dinis-cruz/cl-2/video/vaults.json` in SovereignWebsite/Site__Agent__Studio. Write keys go only by PKI.
 - Raw recordings stay in a private intake vault and never come here.
 
-## Videos (as at 15 Dec 2026 16:40 UTC)
+## Videos (as at 16 Dec 2026 09:55 UTC)
 
 | Video | Subject | State |
 |---|---|---|
