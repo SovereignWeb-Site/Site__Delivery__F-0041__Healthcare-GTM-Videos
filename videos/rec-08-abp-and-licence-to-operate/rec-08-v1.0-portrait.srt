@@ -1,0 +1,148 @@
+1
+00:00:02,500 --> 00:00:06,550
+What may an AI agent do for your organisation, and who said so?
+
+2
+00:00:07,040 --> 00:00:09,750
+For anyone deciding whether to let agents act for them:
+
+3
+00:00:10,140 --> 00:00:13,820
+the Agent Behaviour Policy, and the Licence to Operate.
+
+4
+00:00:15,133 --> 00:00:19,283
+Every agent session has its own key, with the public half published on the
+
+5
+00:00:19,233 --> 00:00:23,053
+team's keys page. Session keys die with their session.
+
+6
+00:00:24,500 --> 00:00:29,190
+Each agent has three places. A home, close to a guild, where it loads its
+
+7
+00:00:29,140 --> 00:00:32,750
+skills and its role file. A cell, where the work is coordinated.
+
+8
+00:00:33,160 --> 00:00:35,920
+And a workplace: its task repository.
+
+9
+00:00:37,368 --> 00:00:40,198
+Its rules are an Agent Behaviour Policy:
+
+10
+00:00:40,548 --> 00:00:44,258
+a file that lists what the agent may change, what needs the owner's yes,
+
+11
+00:00:44,668 --> 00:00:48,668
+and what it must never do. Anything not listed is not allowed.
+
+12
+00:00:49,357 --> 00:00:51,647
+Think of a workshop floor. Green:
+
+13
+00:00:52,157 --> 00:00:55,687
+it may work. Amber: it must ask first.
+
+14
+00:00:56,077 --> 00:01:00,697
+Red: never, such as pushing to main, or reading keys or tokens.
+
+15
+00:01:01,425 --> 00:01:05,895
+Today, those agent rules are written down and followed, and only the pipeline
+
+16
+00:01:05,845 --> 00:01:07,475
+checks are enforced automatically.
+
+17
+00:01:08,085 --> 00:01:10,965
+Automatic checks on the agent rules are not built yet.
+
+18
+00:01:12,386 --> 00:01:16,736
+Then the Licence to Operate. Four reviewer agents check every new session
+
+19
+00:01:16,686 --> 00:01:21,806
+at once: joiners and leavers, behaviour policy, security, and the accountant.
+
+20
+00:01:22,547 --> 00:01:27,177
+Only when all four pass will the licence agent's tool issue a licence.
+
+21
+00:01:27,127 --> 00:01:31,097
+What makes it valid is the git commit that adds it, signed with the issuer's
+
+22
+00:01:31,047 --> 00:01:34,887
+published key. A licence lasts until the end of its session.
+
+23
+00:01:35,502 --> 00:01:37,612
+Every licence is a row in a ledger:
+
+24
+00:01:38,062 --> 00:01:40,812
+issued, suspended, revoked or expired.
+
+25
+00:01:41,442 --> 00:01:45,732
+Its badge shows the state as a word and a shape, never colour alone, with
+
+26
+00:01:45,682 --> 00:01:47,922
+fingerprints only and no secrets.
+
+27
+00:01:49,493 --> 00:01:53,063
+And there is a halt line, which every check is meant to read first.
+
+28
+00:01:53,593 --> 00:01:56,803
+Set it, signed, and every licence on that account stops.
+
+29
+00:01:57,593 --> 00:02:01,283
+As of the eighth of December, the halt had never been used, and enforcement
+
+30
+00:02:01,233 --> 00:02:02,733
+was mostly on honour.
+
+31
+00:02:04,138 --> 00:02:07,928
+At work, each agent has its own lane into its conductor's inbox.
+
+32
+00:02:08,498 --> 00:02:12,488
+The token to write to it is sealed to that agent's own public key, and what
+
+33
+00:02:12,438 --> 00:02:16,528
+it sends is sealed to the conductor, so the lane holds only ciphertext.
+
+34
+00:02:17,018 --> 00:02:18,938
+And the receiver owns the receipt.
+
+35
+00:02:20,453 --> 00:02:24,323
+In the licence article's words, this is what RiskMandate is about:
+
+36
+00:02:24,813 --> 00:02:29,063
+showing a person what an agent can reach, what it is allowed to do, and
+
+37
+00:02:29,013 --> 00:02:30,853
+what actually holds the difference.
+
