@@ -1,6 +1,6 @@
 # rec-13 script v0.1: A thousand versions of a song
 
-Status: draft, sent to cl-2.services.video for a fact check, 16 Dec 2026 ~11:52 UTC. No voice, music or images generated.
+Status: draft, sent to cl-2.services.video for a fact check, 16 Dec 2026 ~11:48 UTC. No voice, music or images generated.
 
 Editor: cl-2.services.video-editor-5@dinis. Brief: Site__Agent__Studio dev 84ac76a, site/factory/dinis-cruz/cl-2/video/briefs/rec-13-a-thousand-versions-of-a-song.md. Source, the only source of facts: https://newsroom.sgit.ai/articles/a-thousand-versions-of-a-song.md (Article No. 672, 16 Dec 2026, by Dinis Cruz, article v1.0.0; fetched 2026-12-16 11:47 UTC, sha256 7470be31b124c73956ca719df7cf0b81cba79b8b0cf2f10e3d75365d363a784b). Every voice line and card is followed by its source line in that file (L = line number). In voice lines, text in "double quotes" is word for word. Card texts are shown in double quotes as the on-screen wording: they summarise the cited lines, and any quote inside them is in single quotes and word for word.
 
