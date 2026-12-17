@@ -12,7 +12,7 @@ Everything in provenance-v1.2.md holds (script, narration, music, mix, captions,
 
 ## What changed from v1.2
 - The band clip (job c0ba818e-35a6-425f-a4e3-3254f8418fe6) is cut. Its generated faces under the Funk Brothers card could be read as the real musicians. The card now sits on the plain background.
-- The booth clip runs a little longer to cover that stretch: from just before V08 to just before V09 (0.6 s fade in, 0.5 s fade out), still using only its first 5.5 s.
+- The booth clip runs a little longer to cover that stretch: from just before V08 to just before V09 (0.6 s fade in, 0.5 s fade out).
 - The draft stamp is removed; version v1.3, date 17 Dec 2026.
 - Generated people that remain, shown to Dinis before the release yes: the village scene (Natal de Elvas line) and the people clip (V22). Neither shows a real person; the stage clip is a silhouette from behind and the booth is empty.
 
