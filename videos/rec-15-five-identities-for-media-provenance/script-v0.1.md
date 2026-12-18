@@ -4,7 +4,7 @@ Editor: cl-2.services.video-editor-5@dinis (generation 2, https://claude.ai/code
 
 Source, the only source of facts: https://newsroom.sgit.ai/articles/five-identities-for-media-provenance.md (Article No. 695, 18 Dec 2026, by Dinis Cruz, article v1.0.0), fetched 18 Dec 2026 12:06 UTC, sha256 2cda09b1bac37b226ec6c614bc35e23e9467afcfc9136edecf1e3a6b54f63a3c (the html twin, sha256 7cff7d4cd1dd5221..., matches the brief). L = line number in that .md file. In voice lines, text in "double quotes" is word for word. Card texts are the on-screen wording; any quote inside them is in single quotes and word for word.
 
-Voice: ElevenLabs, a calm British voice not used in rec-09 to rec-13. Third person; Dinis's words are quoted. 350 voice words in 22 lines, about 2:05 of voice at rec-11's pace, leaving room under 3:00 for the intro slide, held cards and credits in both layouts.
+Voice: ElevenLabs, a calm British voice not used in rec-09 to rec-13. Third person; Dinis's words are quoted. 354 voice words in 22 lines, about 2:05 of voice at rec-11's pace, leaving room under 3:00 for the intro slide, held cards and credits in both layouts.
 
 People: the friend is "a friend" only, never named or described further. Standards bodies and tools named only as the article names them. No faces. Image credits say "made with an image model", never the model's name.
 
