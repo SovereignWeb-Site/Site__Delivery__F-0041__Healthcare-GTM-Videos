@@ -1,0 +1,187 @@
+{
+ "prefix": {
+  "sw": "https://sovereignwebsite.org/ns#"
+ },
+ "agent": {
+  "sw:dinis": {
+   "prov:label": "Dinis Cruz (owner)"
+  },
+  "sw:video": {
+   "prov:label": "cl-2.services.video@dinis"
+  },
+  "sw:editor4": {
+   "prov:label": "cl-2.services.video-editor-4@dinis"
+  },
+  "sw:suno-agent": {
+   "prov:label": "cl-8.suno@dinis"
+  },
+  "sw:p-suno-1": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "Suno"
+  },
+  "sw:p-hf-img": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "Higgsfield (image)"
+  },
+  "sw:p-hf-vid": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "Higgsfield (image to video)"
+  },
+  "sw:p-ffmpeg": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "ffmpeg"
+  }
+ },
+ "entity": {
+  "sw:song": {
+   "prov:label": "song mp3"
+  },
+  "sw:keyframes": {
+   "prov:label": "33 keyframes"
+  },
+  "sw:clips": {
+   "prov:label": "21 clips"
+  },
+  "sw:v0.1": {
+   "prov:label": "v0.1 portrait (review)"
+  },
+  "sw:v1.0": {
+   "prov:label": "v1.0 portrait (release)"
+  },
+  "sw:yes1": {
+   "prov:label": "yes, 16 Dec 19:02"
+  },
+  "sw:yes2": {
+   "prov:label": "release yes, 17 Dec 11:40"
+  }
+ },
+ "activity": {
+  "sw:make-song": {},
+  "sw:make-keyframes": {
+   "prov:startTime": "2026-12-16T19:05:00Z"
+  },
+  "sw:make-clips": {
+   "prov:startTime": "2026-12-17T02:04:00Z"
+  },
+  "sw:edit-v0.1": {},
+  "sw:edit-v1.0": {},
+  "sw:check": {
+   "prov:startTime": "2026-12-17T15:30:00Z"
+  },
+  "sw:post": {
+   "prov:startTime": "2026-12-17T20:02:00Z"
+  }
+ },
+ "wasGeneratedBy": {
+  "_:g1": {
+   "prov:entity": "sw:song",
+   "prov:activity": "sw:make-song"
+  },
+  "_:g2": {
+   "prov:entity": "sw:keyframes",
+   "prov:activity": "sw:make-keyframes"
+  },
+  "_:g3": {
+   "prov:entity": "sw:clips",
+   "prov:activity": "sw:make-clips"
+  },
+  "_:g4": {
+   "prov:entity": "sw:v0.1",
+   "prov:activity": "sw:edit-v0.1"
+  },
+  "_:g5": {
+   "prov:entity": "sw:v1.0",
+   "prov:activity": "sw:edit-v1.0"
+  }
+ },
+ "used": {
+  "_:u1": {
+   "prov:activity": "sw:make-keyframes",
+   "prov:entity": "sw:yes1"
+  },
+  "_:u2": {
+   "prov:activity": "sw:make-clips",
+   "prov:entity": "sw:keyframes"
+  },
+  "_:u3": {
+   "prov:activity": "sw:make-clips",
+   "prov:entity": "sw:song"
+  },
+  "_:u4": {
+   "prov:activity": "sw:edit-v0.1",
+   "prov:entity": "sw:clips"
+  },
+  "_:u5": {
+   "prov:activity": "sw:edit-v0.1",
+   "prov:entity": "sw:song"
+  },
+  "_:u6": {
+   "prov:activity": "sw:edit-v1.0",
+   "prov:entity": "sw:v0.1"
+  },
+  "_:u7": {
+   "prov:activity": "sw:edit-v1.0",
+   "prov:entity": "sw:yes2"
+  },
+  "_:u8": {
+   "prov:activity": "sw:check",
+   "prov:entity": "sw:v1.0"
+  },
+  "_:u9": {
+   "prov:activity": "sw:post",
+   "prov:entity": "sw:v1.0"
+  }
+ },
+ "wasAssociatedWith": {
+  "_:a1": {
+   "prov:activity": "sw:make-song",
+   "prov:agent": "sw:suno-agent"
+  },
+  "_:a2": {
+   "prov:activity": "sw:make-song",
+   "prov:agent": "sw:p-suno-1"
+  },
+  "_:a3": {
+   "prov:activity": "sw:make-keyframes",
+   "prov:agent": "sw:video"
+  },
+  "_:a4": {
+   "prov:activity": "sw:make-keyframes",
+   "prov:agent": "sw:p-hf-img"
+  },
+  "_:a5": {
+   "prov:activity": "sw:make-clips",
+   "prov:agent": "sw:video"
+  },
+  "_:a6": {
+   "prov:activity": "sw:make-clips",
+   "prov:agent": "sw:p-hf-vid"
+  },
+  "_:a7": {
+   "prov:activity": "sw:edit-v0.1",
+   "prov:agent": "sw:editor4"
+  },
+  "_:a8": {
+   "prov:activity": "sw:edit-v1.0",
+   "prov:agent": "sw:editor4"
+  },
+  "_:a9": {
+   "prov:activity": "sw:edit-v1.0",
+   "prov:agent": "sw:p-ffmpeg"
+  },
+  "_:a10": {
+   "prov:activity": "sw:check",
+   "prov:agent": "sw:video"
+  }
+ },
+ "wasAttributedTo": {
+  "_:t1": {
+   "prov:entity": "sw:yes1",
+   "prov:agent": "sw:dinis"
+  },
+  "_:t2": {
+   "prov:entity": "sw:yes2",
+   "prov:agent": "sw:dinis"
+  }
+ }
+}

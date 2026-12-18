@@ -1,0 +1,621 @@
+{
+ "manifest": "rec-14 Os Baleeiros do Pico, provenance manifest v1",
+ "made": "2026-12-18 by cl-2.services.video@dinis",
+ "vault": "1xbx1xfl",
+ "five_identities": {
+  "world": "generated (IPTC trainedAlgorithmicMedia for song, keyframes, clips; compositeWithTrainedAlgorithmicMedia for the release)",
+  "actors": [
+   {
+    "id": "Dinis Cruz",
+    "role": "owner, approver"
+   },
+   {
+    "id": "cl-2.services.video@dinis",
+    "role": "lead, generation, checks",
+    "signing_key": "sha256:3d03ba6a318e1bf7"
+   },
+   {
+    "id": "cl-2.services.video-editor-4@dinis",
+    "role": "storyboard, edit"
+   },
+   {
+    "id": "cl-8.suno@dinis",
+    "role": "song"
+   }
+  ],
+  "devices": [
+   {
+    "id": "account B cloud containers",
+    "role": "render, check"
+   }
+  ],
+  "processors": [
+   {
+    "id": "p-hf-img",
+    "platform": "Higgsfield",
+    "kind": "image"
+   },
+   {
+    "id": "p-hf-vid",
+    "platform": "Higgsfield",
+    "kind": "image-to-video"
+   },
+   {
+    "id": "p-suno-1",
+    "platform": "Suno",
+    "kind": "song"
+   },
+   {
+    "id": "p-ffmpeg",
+    "platform": "ffmpeg",
+    "kind": "edit"
+   }
+  ],
+  "time": [
+   [
+    "yes for pictures",
+    "2026-12-16T19:02:44Z",
+    "yes, go ahead with the rec-14 pictures"
+   ],
+   [
+    "keyframes",
+    "2026-12-16T19:05Z"
+   ],
+   [
+    "song files received",
+    "2026-12-17T02:00Z"
+   ],
+   [
+    "clips",
+    "2026-12-17T02:04Z"
+   ],
+   [
+    "v0.1 to Dinis",
+    "2026-12-17T06:45Z"
+   ],
+   [
+    "release yes",
+    "2026-12-17T11:40Z",
+    "That is great red-14 , can you just add a watermark of https://sovereignwebsite.org and sent it for release"
+   ],
+   [
+    "v1.0 check clean",
+    "2026-12-17T15:30Z"
+   ],
+   [
+    "live",
+    "2026-12-17T20:02Z"
+   ]
+  ]
+ },
+ "entities": [
+  {
+   "path": "assets.md",
+   "sha256": "77eb2dd31e10d3f712679268a39e1b11d6c7354ff3b28ba76e07699d74a6811e",
+   "bytes": 5143,
+   "stage": "record"
+  },
+  {
+   "path": "audio/os-baleeiros-do-pico.audio-analysis.json",
+   "sha256": "781818194594a3792374a1e1b6003c8d0de8dee4faf769f9cd1c13c68171dfed",
+   "bytes": 33058,
+   "stage": "song"
+  },
+  {
+   "path": "audio/os-baleeiros-do-pico.lyrics-alignment.json",
+   "sha256": "789a9a210e26df54076a56e5c795cc29f63f745097a7965eeee0f64cd3b43a15",
+   "bytes": 25210,
+   "stage": "song"
+  },
+  {
+   "path": "audio/os-baleeiros-do-pico.mp3",
+   "sha256": "ca37b6586404e541a07849be5e28d68c54aea50415878f87a8b0ed22c64719d3",
+   "bytes": 4386512,
+   "stage": "song",
+   "processor": "Suno p-suno-1"
+  },
+  {
+   "path": "visuals/clips.json",
+   "sha256": "e1b00408b47e3a6614009d977678de110767f8b391498b6a028a653ebf47ff05",
+   "bytes": 21461,
+   "stage": "record"
+  },
+  {
+   "path": "visuals/clips/c01-p.mp4",
+   "sha256": "af8a8a52a8b812b205ee3e1c220978d7e3ccb3ab1bb75ffcd38c38ce0dbcde0f",
+   "bytes": 3444899,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "5ac18a8d-d443-4eb1-a736-ec465a5ea293"
+  },
+  {
+   "path": "visuals/clips/c02-p.mp4",
+   "sha256": "2a1f423765988cfed92f74a754028675670593a7b1dcdf379863b9d13f8a4d8f",
+   "bytes": 2906185,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "950b286a-403f-4600-8573-ab3c3b49b7f7"
+  },
+  {
+   "path": "visuals/clips/c03-p.mp4",
+   "sha256": "666976eb69824e387839f9a636d07e05cc43886151336b617ae8b068baa539d0",
+   "bytes": 4283554,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "cf3d96b5-0aef-4ff9-bc02-c8f6aaa29e60"
+  },
+  {
+   "path": "visuals/clips/c04-p.mp4",
+   "sha256": "a1987e4c2e59df394b099bb2e16685bbe8a31f7e0da6f85a523bc5ed5d361e30",
+   "bytes": 2639042,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "8b259b54-7e44-485e-9fcc-fb4bedb92b9f"
+  },
+  {
+   "path": "visuals/clips/c05-p.mp4",
+   "sha256": "28dfa5b83c36b277af6539ebbd6c8d932d1dd9234d929e2bae84371395f8d2a8",
+   "bytes": 4021752,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "b6d2b511-d000-4693-a658-242bed61da23"
+  },
+  {
+   "path": "visuals/clips/c06-p.mp4",
+   "sha256": "3328a525c1162002d90af7bc1acff2a90968efe0dcc19e23ff79c6f19ec95101",
+   "bytes": 3013253,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "dca3288b-3205-4586-85eb-ab8256444722"
+  },
+  {
+   "path": "visuals/clips/c07-p.mp4",
+   "sha256": "a7ba24d69a48fa6f6ca2fe3db6a9a10b33c7b440d4e8fd51d449acd14aa82133",
+   "bytes": 2718724,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "17a0723d-13ae-437b-bd19-fcad93d57e64"
+  },
+  {
+   "path": "visuals/clips/c08-p.mp4",
+   "sha256": "1a82a698fef414c04adf7e0d09a146331ae24b258a69555f0aec325ad7c9a67d",
+   "bytes": 3144981,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "1a2f5157-fd80-477d-b809-42e43c1941ba"
+  },
+  {
+   "path": "visuals/clips/c09-p.mp4",
+   "sha256": "607be96bf35883e22f327596a58f06ba586934143ee20e464cb1fae23a626fe8",
+   "bytes": 3872470,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "2e3a0234-dc89-4762-9249-3edcf9a93e81"
+  },
+  {
+   "path": "visuals/clips/c10-p.mp4",
+   "sha256": "c02d088dee46aa5dc81e0d35ad8059003918a4c19d1501bbf0c537239910cbe2",
+   "bytes": 2771310,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "9d9052d5-1946-4e8b-8fa1-3331a2d5a832"
+  },
+  {
+   "path": "visuals/clips/c11-p.mp4",
+   "sha256": "d4805901bfb313c5ee778d0f4ec430ceb40626fca9a08a4c9a4a8ab3b2a8cb68",
+   "bytes": 2721724,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "7b9dca5b-3ea2-40c8-a34c-af426bf4c9de"
+  },
+  {
+   "path": "visuals/clips/c12-p.mp4",
+   "sha256": "ce3a0deda30d5ed76c659f9920bed54553d3b055f3f2ec743b02e28fed16e9be",
+   "bytes": 2562153,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "880141b7-82a7-4795-802e-a8d2bf8fb04c"
+  },
+  {
+   "path": "visuals/clips/c13-p.mp4",
+   "sha256": "8a8c2ba010704a051fd20e595a89542995747d810e8a4e650fa5e842c9066cf7",
+   "bytes": 3833214,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "5f6ca0bc-b054-40ef-bfa9-4b48d6aa1a9d"
+  },
+  {
+   "path": "visuals/clips/c14-p.mp4",
+   "sha256": "6f4f67bcf22eb2ba4a792d5f74bade4c3e28473fc57199ac231755e6d22af80a",
+   "bytes": 2885416,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "51717778-da03-4388-9a7f-6b0f5c88c2a8"
+  },
+  {
+   "path": "visuals/clips/c15-p.mp4",
+   "sha256": "13bcc8c620693f0ff25b2e7d8ae9ecad6e7ff13a596e8a8aa721e22014509396",
+   "bytes": 8152214,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "ea400c24-b899-41ce-b5f2-56cfe8e84e39"
+  },
+  {
+   "path": "visuals/clips/c16-p.mp4",
+   "sha256": "3338549f071e050d0c61ac22091181499c74e64c95e13188e45ca940c91b0b1c",
+   "bytes": 2822989,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "d4b5d9d2-e81d-467f-8921-c5b5dc46a3f6"
+  },
+  {
+   "path": "visuals/clips/c18-p.mp4",
+   "sha256": "a6ce005c07976ecafa7e4ff4421787ff99be8a2f78340e4bf081980f169b98fa",
+   "bytes": 3407568,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "a3bdd698-6031-4a98-87e1-94e7f7a6caa1"
+  },
+  {
+   "path": "visuals/clips/c19-p.mp4",
+   "sha256": "051bf8acf0dc985cbe2a84dc1db13e0331f7c161d5b2639173891bd13eb69ce0",
+   "bytes": 2334863,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "120ab155-e1ae-4c23-8d12-70c48d44c17a"
+  },
+  {
+   "path": "visuals/clips/c20-p.mp4",
+   "sha256": "2f941e961e4f66ef6947c9d165b2e06aab52c685a40a892edbf7deadab84cfcb",
+   "bytes": 2495079,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "170fa0cb-8a3d-4701-b82a-579949496564"
+  },
+  {
+   "path": "visuals/clips/c21-p.mp4",
+   "sha256": "d7061c1015e6b2af184575e7c3a6500f761ec033c37d54e33601c7dae57f66e9",
+   "bytes": 2587453,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "e5a40cba-5720-4ad5-a6c3-6a242165e57c"
+  },
+  {
+   "path": "visuals/clips/c22-p.mp4",
+   "sha256": "e6f068015687db66fb179841fed0711acc67130cd128f194ebbbc52c12329612",
+   "bytes": 3541798,
+   "stage": "clip",
+   "processor": "Higgsfield p-hf-vid",
+   "job": "9091bad7-839f-4fdb-a04b-4e3593a63f7d"
+  },
+  {
+   "path": "visuals/keyframes-check.md",
+   "sha256": "157bca46dffc9e82822c508547bb8bafd02a5b39a8cfacc4bb2c08398180a46e",
+   "bytes": 1712,
+   "stage": "record"
+  },
+  {
+   "path": "visuals/keyframes/k01-l.png",
+   "sha256": "ae354fd1803fff02bffc744b334ddd177f91ec89f64232f68f2a3f35bdfb6beb",
+   "bytes": 8271362,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "d5b26995-a97d-44e2-b8f7-a00e3c28be71"
+  },
+  {
+   "path": "visuals/keyframes/k01-p.png",
+   "sha256": "5ce73f820a33450306b557525b62ea4cdcd18e81a7e8286c88b3c56d041b3d55",
+   "bytes": 9333821,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "7d6407dd-6484-4e44-a8a4-a1b4016e0d50"
+  },
+  {
+   "path": "visuals/keyframes/k02-l.png",
+   "sha256": "082ba9612f92d628f6470ea6a7e6c3c84abf1a0415f751f99f5f1d54669b2951",
+   "bytes": 8912981,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "eee6715e-6be5-412e-8625-ec509d2d917e"
+  },
+  {
+   "path": "visuals/keyframes/k02-p.png",
+   "sha256": "53e4a26ef913718adcc77c5c8a742a869cc495371c5fce7293c89efb0add4bc2",
+   "bytes": 9449056,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "14eda9dd-7331-4304-9303-356f9e53130f"
+  },
+  {
+   "path": "visuals/keyframes/k03-l.png",
+   "sha256": "df259facea7e7a3acee31a58edb2c70eb7f358bcf9b7485e04a1c31bdb8391d3",
+   "bytes": 8164980,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "3ff363de-78db-4739-947e-16635bd2580d"
+  },
+  {
+   "path": "visuals/keyframes/k03-p.png",
+   "sha256": "0193379de92aecacee369650aef1b61d5587ac38dea5c94a6485b420f7af0b10",
+   "bytes": 8133215,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "ea5e82b2-1ef8-4318-b69e-b35262acff44"
+  },
+  {
+   "path": "visuals/keyframes/k04-l.png",
+   "sha256": "86bd988e0432d46cb8fa93bc9e4dfa8d810c249689774aded0b943d36637b488",
+   "bytes": 8173983,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "31c730b6-f911-485c-90ac-c75a974f2f0e"
+  },
+  {
+   "path": "visuals/keyframes/k04-p.png",
+   "sha256": "923fcc4c9d3facb4d8af57cab5bfe034d52b1e132758b23e8e3651fab84cee98",
+   "bytes": 8645982,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "47257bfa-5f78-43e1-839f-c37617691dc6"
+  },
+  {
+   "path": "visuals/keyframes/k05-l.png",
+   "sha256": "9d61b8489d132a94ae652e87b0d6866b70f79211d38f0fcbd343f04147c50169",
+   "bytes": 9466473,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "823ff289-def7-48bb-8d4c-a96b9b5d1a10"
+  },
+  {
+   "path": "visuals/keyframes/k05-p.png",
+   "sha256": "1c29c0451460a6f13c6349106c0b7c3815f17bfb4021059e911e8898d9c18a5f",
+   "bytes": 9289567,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "60a9a3b7-7222-4236-84b6-0e2c0abf391e"
+  },
+  {
+   "path": "visuals/keyframes/k06-l.png",
+   "sha256": "0cc8eb5a8d7839b8a452f4e8765df5a789fdf7bd82e1e27799435f817fca6979",
+   "bytes": 8532569,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "65a5278a-a03e-4ca6-bd4c-e53a63921477"
+  },
+  {
+   "path": "visuals/keyframes/k06-p.png",
+   "sha256": "cfc06f4f20a0edfc5ea1951705d4e734276eef0d6b5f3f7e92aa860510362d8e",
+   "bytes": 9322711,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "df9ce213-d1c1-421a-abf6-3b91123008d2"
+  },
+  {
+   "path": "visuals/keyframes/k07-l.png",
+   "sha256": "2f448ccc124d688644a429f8c049d7639d502eff7aa87b52420e381d3f6cfb34",
+   "bytes": 8604809,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "0850bc6c-5b89-4e32-818f-a1f47ce67ff3"
+  },
+  {
+   "path": "visuals/keyframes/k07-p.png",
+   "sha256": "2d0741fdcdee1a102e76fd8dd2c5b4b577bc36a243d14268a395653e12f73c05",
+   "bytes": 8434011,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "45fa4514-3be3-4896-9238-6cb90bf027d4"
+  },
+  {
+   "path": "visuals/keyframes/k08-l.png",
+   "sha256": "cbb3a73f2e729917cd6ee9f53d6d2796f40451e0a2476d0ab025da61151fb300",
+   "bytes": 9820025,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "0c302b35-2b26-43cf-9bef-af33d5d260b8"
+  },
+  {
+   "path": "visuals/keyframes/k08-p.png",
+   "sha256": "4554917fd52d4f46da9a3de2e4f56400415174cbcccfca72e4120eb92840f3ea",
+   "bytes": 9433891,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "963ef7dc-bcda-4688-9c91-1c431b6a6176"
+  },
+  {
+   "path": "visuals/keyframes/k09-l.png",
+   "sha256": "9d6746f48b48c6a613248d1e6ac24625201703128e7147bfcbe25dd51e8f0be3",
+   "bytes": 8669945,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "7f65c71e-7557-4c58-991e-6412422a6e70"
+  },
+  {
+   "path": "visuals/keyframes/k09-p.png",
+   "sha256": "1ba79acefabeb137fdce829f275b945792b1bc4c1abebe0b4e45e564cd5a618d",
+   "bytes": 9163283,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "5403a78e-cbb6-4707-b678-5b60945b917d"
+  },
+  {
+   "path": "visuals/keyframes/k10-l.png",
+   "sha256": "ad3de257f604447bca0b6dc347f7f3813fed4c548baadfb97ad3b7974aeddcfd",
+   "bytes": 9648047,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "6c231313-f697-4fcb-8458-076475eac8fa"
+  },
+  {
+   "path": "visuals/keyframes/k10-p.png",
+   "sha256": "ab2b085a863296c2dfb311681659df90e510339ef0aac9996ccb10a581ce3acc",
+   "bytes": 10064985,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "89929547-fabb-490b-8612-aee2d94bbcf2"
+  },
+  {
+   "path": "visuals/keyframes/k11-l.png",
+   "sha256": "d8e02568246b3810c723dcdbf6c81805da03bff9ff8e9e812b89224529fa074a",
+   "bytes": 9738088,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "cfc26fa9-b561-4756-bae2-c89b505cbc40"
+  },
+  {
+   "path": "visuals/keyframes/k11-p.png",
+   "sha256": "060334a2409152da08563f38f5253e28f34275fa5c15f26b69ee303fc3716dbb",
+   "bytes": 8654388,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "1c0c7c87-f1f6-428f-9afe-4413299c8c8b"
+  },
+  {
+   "path": "visuals/keyframes/k12-l.png",
+   "sha256": "c19fd0ea26f125ddf3ea461109a6c96c361b2911f705ea9a6f44f827807429e4",
+   "bytes": 8514360,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "b9064f22-9781-4d76-ae73-0a55541b82dd"
+  },
+  {
+   "path": "visuals/keyframes/k12-p.png",
+   "sha256": "1da28a7939b5e12a4eabd9f0b198e3651cbaf55555c1b4e11ace4453816544f1",
+   "bytes": 8568681,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "56f104fb-a48d-4791-a818-d021e252512c"
+  },
+  {
+   "path": "visuals/keyframes/k13-l.png",
+   "sha256": "f48828ee98d87f4be5cc9d06d7b5ec097d5e9dddb4cd20c470841248367e6399",
+   "bytes": 9012199,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "4b153ea7-76b2-488b-a44f-8c6019f791a7"
+  },
+  {
+   "path": "visuals/keyframes/k13-p.png",
+   "sha256": "f2f59bf9b66c816d227310175264abf5d0dc06f42f536ef36342e2c5a5362d75",
+   "bytes": 8594287,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "5c0397fb-9ad3-4ac7-b6e0-9888328031cd"
+  },
+  {
+   "path": "visuals/keyframes/k14-l.png",
+   "sha256": "ecf9066a18c4527087364f7a169f335ade211094a4c461237ac1bf4d131f16f9",
+   "bytes": 8449722,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "47552f77-48ee-4c92-b989-5e3b6d4d84ce"
+  },
+  {
+   "path": "visuals/keyframes/k14-p.png",
+   "sha256": "ad56efbdd6bde2296fffa82aace08b8135f975d9f5305e9efdb92552ecb1a3bc",
+   "bytes": 8448550,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "40e52764-328e-44bc-9128-2f0b06933158"
+  },
+  {
+   "path": "visuals/keyframes/k15-l.png",
+   "sha256": "e9fc30dedf5e9cdffa051d800863b35ca75425eb8681eaf640e7c5de9b5cbcc6",
+   "bytes": 8119679,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "e7691fe1-ca7c-44c6-b8fb-90b90d63184a"
+  },
+  {
+   "path": "visuals/keyframes/k15-p.png",
+   "sha256": "830e432d7889eea97a44e76de0614622dbd89ae37e310c8d048b31ecba862dff",
+   "bytes": 8420548,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "9eb9fa32-4438-4841-b48c-23c31fdb3a0f"
+  },
+  {
+   "path": "visuals/keyframes/k16-l.png",
+   "sha256": "fd864503b88c6d25b1a2e873ede45b1b0edd965845b73e5065e7f8d953893e37",
+   "bytes": 9494412,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "0d29a524-ac43-431c-ad51-169ff5c22da4"
+  },
+  {
+   "path": "visuals/keyframes/k16-p.png",
+   "sha256": "a56cfe0b1894a76abab24d26ad6b6840b1604099a2a6be64110541f6abe2aeb5",
+   "bytes": 8156299,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img",
+   "job": "2690699d-7208-46d4-8301-4ea0aafca022"
+  },
+  {
+   "path": "visuals/keyframes/rejected/k16-l-take1-plain-wood.png",
+   "sha256": "3e1320a08b41409301fc2d70e29f85a7fded9c1743fd524ddc1047514f4b602c",
+   "bytes": 8211917,
+   "stage": "keyframe",
+   "processor": "Higgsfield p-hf-img"
+  },
+  {
+   "path": "visuals/prompts.json",
+   "sha256": "2fe073e828a58430a5cb7a4653daedbc1cb3fb4cc48a51bbf04751be17f56245",
+   "bytes": 37393,
+   "stage": "record"
+  },
+  {
+   "path": "work/v0.1/provenance.md",
+   "sha256": "ff40efdb7690015a71f00af3e5107f29101fe019827818f12fac4af23f53d644",
+   "bytes": 4234,
+   "stage": "review v0.1"
+  },
+  {
+   "path": "work/v0.1/rec-14-v0.1-portrait.mp4",
+   "sha256": "46601aabc1fd752c88ecbd58375ad572ef36d1dc15d7daf1a2125035ac1b9dc8",
+   "bytes": 182744451,
+   "stage": "review v0.1"
+  },
+  {
+   "path": "work/v1.0/build/lines.json",
+   "sha256": "1b4e2fba299f6f14f39a6d08fb997e2324735fd64730eaa67b12d5edb58b6b93",
+   "bytes": 11529,
+   "stage": "release v1.0"
+  },
+  {
+   "path": "work/v1.0/post-brief-v1.0.md",
+   "sha256": "71d1bb8971c89175b2e415602152c261f9be5390a9316009b4bb62e8fd68fd6a",
+   "bytes": 2893,
+   "stage": "release v1.0"
+  },
+  {
+   "path": "work/v1.0/provenance.md",
+   "sha256": "ea441bdd389978982147515ee16636bc305121d232e525ce4e6e5fccc20d7a5d",
+   "bytes": 4819,
+   "stage": "release v1.0"
+  },
+  {
+   "path": "work/v1.0/rec-14-v1.0-portrait-thumbnail.jpg",
+   "sha256": "d8563b7fee9569f390b4e2c84a07f7b314964678a14dbecd7ce1ff5f297e4aab",
+   "bytes": 146318,
+   "stage": "release v1.0"
+  },
+  {
+   "path": "work/v1.0/rec-14-v1.0-portrait.mp4",
+   "sha256": "59b4abb2ea0c2e60f4efe4a897bb01e5d465629d4582871e6744cdc7aa041fe9",
+   "bytes": 182585762,
+   "stage": "release v1.0"
+  },
+  {
+   "path": "work/v1.0/rec-14-v1.0-portrait.srt",
+   "sha256": "2f9e6f72213ad3b3fc9c651f1f8109da26c38faf42649c65469337f6bd7e396a",
+   "bytes": 2852,
+   "stage": "release v1.0"
+  }
+ ],
+ "not_signed": [
+  "Dinis's approvals are his typed words, recorded verbatim; not signed with his key",
+  "the song's own Suno credentials are not available to us",
+  "the cloud container has no device identity",
+  "times are from session records, not a trusted time-stamp"
+ ]
+}
