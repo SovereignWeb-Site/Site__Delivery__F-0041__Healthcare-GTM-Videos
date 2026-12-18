@@ -1,0 +1,216 @@
+{
+ "prefix": {
+  "sw": "https://sovereignwebsite.org/ns#"
+ },
+ "agent": {
+  "sw:dinis": {
+   "prov:label": "Dinis Cruz (author, owner)"
+  },
+  "sw:video": {
+   "prov:label": "cl-2.services.video@dinis"
+  },
+  "sw:editor5": {
+   "prov:label": "cl-2.services.video-editor-5@dinis"
+  },
+  "sw:p-el-tts": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "ElevenLabs (speech)"
+  },
+  "sw:p-el-music": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "ElevenLabs (music)"
+  },
+  "sw:p-newsroom-img": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "image model (as the article credits it)"
+  },
+  "sw:p-render": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "headless browser + ffmpeg"
+  }
+ },
+ "entity": {
+  "sw:article": {
+   "prov:label": "article No. 695 + 11 figures"
+  },
+  "sw:brief": {
+   "prov:label": "brief"
+  },
+  "sw:script": {
+   "prov:label": "script v0.2 (fact-checked)"
+  },
+  "sw:voice": {
+   "prov:label": "22 voice lines"
+  },
+  "sw:music": {
+   "prov:label": "music 175 s"
+  },
+  "sw:v0.1": {
+   "prov:label": "v0.1 (review)"
+  },
+  "sw:v1.0": {
+   "prov:label": "v1.0 landscape + portrait"
+  },
+  "sw:ask": {
+   "prov:label": "ask, 18 Dec"
+  },
+  "sw:yes": {
+   "prov:label": "release yes, 18 Dec"
+  }
+ },
+ "activity": {
+  "sw:write-article": {},
+  "sw:write-brief": {},
+  "sw:write-script": {},
+  "sw:make-voice": {},
+  "sw:make-music": {},
+  "sw:build-v0.1": {},
+  "sw:build-v1.0": {},
+  "sw:check": {},
+  "sw:post": {}
+ },
+ "wasGeneratedBy": {
+  "_:g0": {
+   "prov:entity": "sw:article",
+   "prov:activity": "sw:write-article"
+  },
+  "_:g1": {
+   "prov:entity": "sw:brief",
+   "prov:activity": "sw:write-brief"
+  },
+  "_:g2": {
+   "prov:entity": "sw:script",
+   "prov:activity": "sw:write-script"
+  },
+  "_:g3": {
+   "prov:entity": "sw:voice",
+   "prov:activity": "sw:make-voice"
+  },
+  "_:g4": {
+   "prov:entity": "sw:music",
+   "prov:activity": "sw:make-music"
+  },
+  "_:g5": {
+   "prov:entity": "sw:v0.1",
+   "prov:activity": "sw:build-v0.1"
+  },
+  "_:g6": {
+   "prov:entity": "sw:v1.0",
+   "prov:activity": "sw:build-v1.0"
+  }
+ },
+ "used": {
+  "_:u0": {
+   "prov:activity": "sw:write-brief",
+   "prov:entity": "sw:ask"
+  },
+  "_:u1": {
+   "prov:activity": "sw:write-brief",
+   "prov:entity": "sw:article"
+  },
+  "_:u2": {
+   "prov:activity": "sw:write-script",
+   "prov:entity": "sw:brief"
+  },
+  "_:u3": {
+   "prov:activity": "sw:write-script",
+   "prov:entity": "sw:article"
+  },
+  "_:u4": {
+   "prov:activity": "sw:make-voice",
+   "prov:entity": "sw:script"
+  },
+  "_:u5": {
+   "prov:activity": "sw:build-v0.1",
+   "prov:entity": "sw:voice"
+  },
+  "_:u6": {
+   "prov:activity": "sw:build-v0.1",
+   "prov:entity": "sw:music"
+  },
+  "_:u7": {
+   "prov:activity": "sw:build-v0.1",
+   "prov:entity": "sw:article"
+  },
+  "_:u8": {
+   "prov:activity": "sw:build-v1.0",
+   "prov:entity": "sw:v0.1"
+  },
+  "_:u9": {
+   "prov:activity": "sw:build-v1.0",
+   "prov:entity": "sw:yes"
+  },
+  "_:u10": {
+   "prov:activity": "sw:check",
+   "prov:entity": "sw:v1.0"
+  },
+  "_:u11": {
+   "prov:activity": "sw:post",
+   "prov:entity": "sw:v1.0"
+  }
+ },
+ "wasAssociatedWith": {
+  "_:a0": {
+   "prov:activity": "sw:write-article",
+   "prov:agent": "sw:dinis"
+  },
+  "_:a1": {
+   "prov:activity": "sw:write-article",
+   "prov:agent": "sw:p-newsroom-img"
+  },
+  "_:a2": {
+   "prov:activity": "sw:write-brief",
+   "prov:agent": "sw:video"
+  },
+  "_:a3": {
+   "prov:activity": "sw:write-script",
+   "prov:agent": "sw:editor5"
+  },
+  "_:a4": {
+   "prov:activity": "sw:make-voice",
+   "prov:agent": "sw:video"
+  },
+  "_:a5": {
+   "prov:activity": "sw:make-voice",
+   "prov:agent": "sw:p-el-tts"
+  },
+  "_:a6": {
+   "prov:activity": "sw:make-music",
+   "prov:agent": "sw:video"
+  },
+  "_:a7": {
+   "prov:activity": "sw:make-music",
+   "prov:agent": "sw:p-el-music"
+  },
+  "_:a8": {
+   "prov:activity": "sw:build-v0.1",
+   "prov:agent": "sw:editor5"
+  },
+  "_:a9": {
+   "prov:activity": "sw:build-v0.1",
+   "prov:agent": "sw:p-render"
+  },
+  "_:a10": {
+   "prov:activity": "sw:build-v1.0",
+   "prov:agent": "sw:editor5"
+  },
+  "_:a11": {
+   "prov:activity": "sw:build-v1.0",
+   "prov:agent": "sw:p-render"
+  },
+  "_:a12": {
+   "prov:activity": "sw:check",
+   "prov:agent": "sw:video"
+  }
+ },
+ "wasAttributedTo": {
+  "_:t1": {
+   "prov:entity": "sw:ask",
+   "prov:agent": "sw:dinis"
+  },
+  "_:t2": {
+   "prov:entity": "sw:yes",
+   "prov:agent": "sw:dinis"
+  }
+ }
+}
