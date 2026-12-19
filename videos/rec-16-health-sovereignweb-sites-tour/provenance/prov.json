@@ -1,0 +1,183 @@
+{
+ "prefix": {
+  "sw": "https://sovereignwebsite.org/ns#"
+ },
+ "agent": {
+  "sw:dinis": {
+   "prov:label": "Dinis Cruz (presenter, owner)"
+  },
+  "sw:video": {
+   "prov:label": "cl-2.services.video@dinis"
+  },
+  "sw:editor4": {
+   "prov:label": "cl-2.services.video-editor-4@dinis"
+  },
+  "sw:p-el-music": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "ElevenLabs (music)"
+  },
+  "sw:p-render": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "headless browser + ffmpeg"
+  },
+  "sw:p-stt": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "local speech-to-text"
+  }
+ },
+ "entity": {
+  "sw:raw": {
+   "prov:label": "screen, voice, camera (SG/Send)"
+  },
+  "sw:crop": {
+   "prov:label": "checked, cropped screen + voice"
+  },
+  "sw:music": {
+   "prov:label": "music 175 s"
+  },
+  "sw:v01": {
+   "prov:label": "v0.1 to v0.3 (reviews)"
+  },
+  "sw:v10": {
+   "prov:label": "v1.0 landscape + portrait"
+  },
+  "sw:ask": {
+   "prov:label": "ask, 18 Dec"
+  },
+  "sw:cam": {
+   "prov:label": "\"put my video there\""
+  },
+  "sw:yes": {
+   "prov:label": "release yes, 19 Dec"
+  }
+ },
+ "activity": {
+  "sw:record": {},
+  "sw:check-crop": {},
+  "sw:make-music": {},
+  "sw:edit-drafts": {},
+  "sw:edit-final": {},
+  "sw:check": {},
+  "sw:post": {}
+ },
+ "wasGeneratedBy": {
+  "_:g0": {
+   "prov:entity": "sw:raw",
+   "prov:activity": "sw:record"
+  },
+  "_:g1": {
+   "prov:entity": "sw:crop",
+   "prov:activity": "sw:check-crop"
+  },
+  "_:g2": {
+   "prov:entity": "sw:music",
+   "prov:activity": "sw:make-music"
+  },
+  "_:g3": {
+   "prov:entity": "sw:v01",
+   "prov:activity": "sw:edit-drafts"
+  },
+  "_:g4": {
+   "prov:entity": "sw:v10",
+   "prov:activity": "sw:edit-final"
+  }
+ },
+ "used": {
+  "_:u0": {
+   "prov:activity": "sw:check-crop",
+   "prov:entity": "sw:raw"
+  },
+  "_:u1": {
+   "prov:activity": "sw:check-crop",
+   "prov:entity": "sw:ask"
+  },
+  "_:u2": {
+   "prov:activity": "sw:edit-drafts",
+   "prov:entity": "sw:crop"
+  },
+  "_:u3": {
+   "prov:activity": "sw:edit-drafts",
+   "prov:entity": "sw:music"
+  },
+  "_:u4": {
+   "prov:activity": "sw:edit-drafts",
+   "prov:entity": "sw:cam"
+  },
+  "_:u5": {
+   "prov:activity": "sw:edit-drafts",
+   "prov:entity": "sw:raw"
+  },
+  "_:u6": {
+   "prov:activity": "sw:edit-final",
+   "prov:entity": "sw:v01"
+  },
+  "_:u7": {
+   "prov:activity": "sw:edit-final",
+   "prov:entity": "sw:yes"
+  },
+  "_:u8": {
+   "prov:activity": "sw:check",
+   "prov:entity": "sw:v10"
+  },
+  "_:u9": {
+   "prov:activity": "sw:post",
+   "prov:entity": "sw:v10"
+  }
+ },
+ "wasAssociatedWith": {
+  "_:a0": {
+   "prov:activity": "sw:record",
+   "prov:agent": "sw:dinis"
+  },
+  "_:a1": {
+   "prov:activity": "sw:check-crop",
+   "prov:agent": "sw:video"
+  },
+  "_:a2": {
+   "prov:activity": "sw:make-music",
+   "prov:agent": "sw:video"
+  },
+  "_:a3": {
+   "prov:activity": "sw:make-music",
+   "prov:agent": "sw:p-el-music"
+  },
+  "_:a4": {
+   "prov:activity": "sw:edit-drafts",
+   "prov:agent": "sw:editor4"
+  },
+  "_:a5": {
+   "prov:activity": "sw:edit-drafts",
+   "prov:agent": "sw:p-stt"
+  },
+  "_:a6": {
+   "prov:activity": "sw:edit-drafts",
+   "prov:agent": "sw:p-render"
+  },
+  "_:a7": {
+   "prov:activity": "sw:edit-final",
+   "prov:agent": "sw:editor4"
+  },
+  "_:a8": {
+   "prov:activity": "sw:edit-final",
+   "prov:agent": "sw:p-render"
+  },
+  "_:a9": {
+   "prov:activity": "sw:check",
+   "prov:agent": "sw:video"
+  }
+ },
+ "wasAttributedTo": {
+  "_:t1": {
+   "prov:entity": "sw:ask",
+   "prov:agent": "sw:dinis"
+  },
+  "_:t2": {
+   "prov:entity": "sw:cam",
+   "prov:agent": "sw:dinis"
+  },
+  "_:t3": {
+   "prov:entity": "sw:yes",
+   "prov:agent": "sw:dinis"
+  }
+ }
+}

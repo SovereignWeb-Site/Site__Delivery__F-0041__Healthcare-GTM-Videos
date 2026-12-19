@@ -1,0 +1,195 @@
+{
+ "manifest": "rec-16 A guided tour of the health.sovereignweb.site family, provenance manifest v1",
+ "made": "2026-12-19 by cl-2.services.video@dinis, after its three-pass check",
+ "vault": "1xbx1xfl",
+ "five_identities": {
+  "world": "real: Dinis's own screen recording of the live health.sovereignweb.site sites, with his own voice and camera (IPTC screenCapture and digitalCapture); overlays drawn by code; music generated (trainedAlgorithmicMedia); the release is a composite",
+  "actors": [
+   {
+    "id": "Dinis Cruz",
+    "role": "presenter, recorded screen, voice and camera; owner, approver"
+   },
+   {
+    "id": "cl-2.services.video@dinis",
+    "role": "intake, redaction check, crop, music, checks, this manifest",
+    "signing_key": "sha256:3d03ba6a318e1bf7"
+   },
+   {
+    "id": "cl-2.services.video-editor-4@dinis (gen 3)",
+    "role": "edit, captions, cards, OCR",
+    "signing_key": "sha256:b04c1dcd23a099d0"
+   }
+  ],
+  "devices": [
+   {
+    "id": "Dinis's computer and camera (recording)",
+    "role": "capture; no device identity"
+   },
+   {
+    "id": "account B cloud containers",
+    "role": "crop, render, encode, check"
+   }
+  ],
+  "processors": [
+   {
+    "id": "p-el-music",
+    "platform": "ElevenLabs",
+    "kind": "music"
+   },
+   {
+    "id": "p-local-stt",
+    "platform": "local speech-to-text",
+    "kind": "captions and tidy"
+   },
+   {
+    "id": "p-render",
+    "platform": "headless browser"
+   },
+   {
+    "id": "p-encode",
+    "platform": "ffmpeg"
+   },
+   {
+    "id": "p-ocr",
+    "platform": "tesseract"
+   }
+  ],
+  "time": [
+   [
+    "shared",
+    "2026-12-18T16:51Z",
+    "SG/Send share (code withheld: it is a key)"
+   ],
+   [
+    "asked",
+    "2026-12-18T16:55Z",
+    "Hi can you give the task to create a video from this recording of our multiple health.sovereignweb.site sites"
+   ],
+   [
+    "raw checked, cropped copy in vault",
+    "2026-12-18T17:08Z"
+   ],
+   [
+    "music",
+    "2026-12-18T17:28Z"
+   ],
+   [
+    "camera asked for",
+    "2026-12-18T19:22Z",
+    "Can you put my video there, because it makes a whole difference. You have it, correct? Like my camera video."
+   ],
+   [
+    "approval",
+    "2026-12-19T00:38Z",
+    "Yes this is great, can you create the final version for publishing"
+   ],
+   [
+    "v1.0 rendered",
+    "2026-12-19T02:39Z"
+   ]
+  ]
+ },
+ "entities": [
+  {
+   "path": "assets.md",
+   "sha256": "035f1255c1aca9e4c4fc62d633a27eb7e98f86232afb72ada1961ea2fbd5e845",
+   "bytes": 1377,
+   "stage": "record"
+  },
+  {
+   "path": "music/music-175s.mp3",
+   "sha256": "51adb71aabfd6a8f5790bb2f6466510eb5c6f8062029836aacc6c8ccd59a4905",
+   "bytes": 4218514,
+   "stage": "music bed",
+   "processor": "ElevenLabs p-el-music",
+   "world": "trainedAlgorithmicMedia",
+   "job": "4JmKLYcNc8ymgyRs0zF6"
+  },
+  {
+   "path": "source/address-timeline.md",
+   "sha256": "8d2bf79bd1e6194f5acbcb8772b6778344d210335737ec60465ef1fb17cc66ce",
+   "bytes": 563,
+   "stage": "record"
+  },
+  {
+   "path": "source/screen-cropped.mp4",
+   "sha256": "766f5720ca3498cc73467ac12c4ff219199eacaf995cd2d7ddaf2ff6d93a6561",
+   "bytes": 112973501,
+   "stage": "Dinis's screen recording, browser bar cropped",
+   "world": "screenCapture",
+   "processor": "ffmpeg crop p-encode"
+  },
+  {
+   "path": "source/transcript-local.txt",
+   "sha256": "98db56545de4227cb51bdb655cee009dbaadca1e129539a3fb63e45ea8609aa2",
+   "bytes": 3336,
+   "stage": "record"
+  },
+  {
+   "path": "source/voice.wav",
+   "sha256": "6e33be22c9f5e19e4cab07884266891c55b4c72edbe5d52de2f008e056c56c47",
+   "bytes": 14949198,
+   "stage": "Dinis's voice",
+   "world": "digitalCapture"
+  },
+  {
+   "path": "work/v1.0/post-brief-v1.0.md",
+   "sha256": "8af608604e06ea942051ea8fb41ae593c9d59b5b63223b11eea6647ffcfdea8f",
+   "bytes": 3128,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/provenance.md",
+   "sha256": "615645da621bfadec8e063cc9c9d094589ba2f5acbebb977d5df733d6dbb60b5",
+   "bytes": 13638,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-16-v1.0-portrait.mp4",
+   "sha256": "6c38a4b3445b3ceb6513d20fb66cc483890ed799895ea183964f8db52bac39c3",
+   "bytes": 72859005,
+   "stage": "release v1.0",
+   "world": "composite",
+   "processor": "headless browser render p-render, ffmpeg p-encode"
+  },
+  {
+   "path": "work/v1.0/rec-16-v1.0-thumb-L.jpg",
+   "sha256": "abe979c35e18a036a309b21277803fd86937a317cddf083367363a55694b30ad",
+   "bytes": 177935,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-16-v1.0-thumb-P.jpg",
+   "sha256": "aedfe1067043766f4707ddef38e72aeac1044647cf78a64f6fb5b5050ea9257b",
+   "bytes": 167482,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-16-v1.0.mp4",
+   "sha256": "3e977a11a5cfa82dd1ddf17af5e7230ebcf6d7f352c7cf967c397d28ad39e607",
+   "bytes": 84471428,
+   "stage": "release v1.0",
+   "world": "composite",
+   "processor": "headless browser render p-render, ffmpeg p-encode"
+  },
+  {
+   "path": "work/v1.0/rec-16-v1.0.srt",
+   "sha256": "a89accfaa3f25f07cfa26a275ef44b2f42db68a258c473cf03d48e609af48c7c",
+   "bytes": 4291,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "(not in any vault) recording-3-camera.mp4, from Dinis's SG/Send share",
+   "sha256": "68ac27913c59b09487c3ccec7941f9373e8c8077ab16f5a3107d445f13d60289",
+   "bytes": 46371738,
+   "stage": "Dinis's own camera, used at his request",
+   "world": "digitalCapture"
+  }
+ ],
+ "not_signed": [
+  "Dinis's request and approvals are his typed words, quoted verbatim, not signed with his own key",
+  "the recording device has no identity; the raw files carry no credentials",
+  "the camera file is recorded by hash only; it is in no vault, by design",
+  "times come from session records, not a trusted time-stamp"
+ ]
+}
