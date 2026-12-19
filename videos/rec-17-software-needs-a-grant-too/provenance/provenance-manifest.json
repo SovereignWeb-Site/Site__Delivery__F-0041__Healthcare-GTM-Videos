@@ -1,0 +1,449 @@
+{
+ "manifest": "rec-17 Software needs identities and grants too, provenance manifest v1",
+ "made": "2026-12-19 by cl-2.services.video@dinis, after its three-pass check",
+ "vault": "1xbx1xfl",
+ "five_identities": {
+  "world": "drawn by code from SGit Newsroom article No. 697 and its figures (IPTC compositeWithTrainedAlgorithmicMedia for the release; the article's three illustrations and the voice and music trainedAlgorithmicMedia); no generated footage",
+  "actors": [
+   {
+    "id": "Dinis Cruz",
+    "role": "author of the source article; owner, approver"
+   },
+   {
+    "id": "cl-2.services.video@dinis",
+    "role": "lead, brief, fact check, voice, checks, this manifest",
+    "signing_key": "sha256:3d03ba6a318e1bf7"
+   },
+   {
+    "id": "cl-2.services.video-editor-5@dinis",
+    "role": "script, build, captions, OCR"
+   }
+  ],
+  "devices": [
+   {
+    "id": "account B cloud containers",
+    "role": "render, encode, check; no capture device"
+   }
+  ],
+  "processors": [
+   {
+    "id": "p-el-tts",
+    "platform": "ElevenLabs",
+    "kind": "speech",
+    "voice": "Ian - Professional, Warm, Calm"
+   },
+   {
+    "id": "p-el-music",
+    "platform": "ElevenLabs",
+    "kind": "music, reused from rec-15"
+   },
+   {
+    "id": "p-newsroom-img",
+    "platform": "image model credited by the article",
+    "kind": "illustration"
+   },
+   {
+    "id": "p-render",
+    "platform": "headless browser"
+   },
+   {
+    "id": "p-encode",
+    "platform": "ffmpeg"
+   },
+   {
+    "id": "p-ocr",
+    "platform": "tesseract"
+   },
+   {
+    "id": "p-local-stt",
+    "platform": "local speech-to-text",
+    "kind": "pronunciation spot check"
+   }
+  ],
+  "time": [
+   [
+    "asked",
+    "2026-12-18T19:34Z",
+    "Amazing, now I think we already have an agent here perfect to create a video for this follow on  article https://newsroom.sgit.ai/articles/software-needs-a-grant-too.html"
+   ],
+   [
+    "brief",
+    "2026-12-18T19:36Z",
+    "Studio ed2909a"
+   ],
+   [
+    "script fact-checked",
+    "2026-12-18T19:40Z"
+   ],
+   [
+    "voice",
+    "2026-12-18T19:41Z"
+   ],
+   [
+    "v0.1 shown to Dinis",
+    "2026-12-18T19:50Z"
+   ],
+   [
+    "approval",
+    "2026-12-18T23:35Z",
+    "Perfect, please publish it"
+   ],
+   [
+    "v1.0 rendered",
+    "2026-12-19T00:30Z"
+   ]
+  ]
+ },
+ "entities": [
+  {
+   "path": "assets.md",
+   "sha256": "66df7b92f81d54a43de6a017faa87adf7bd105b75b6f13df8c74c7eb9ac95fd2",
+   "bytes": 1324,
+   "stage": "record"
+  },
+  {
+   "path": "audio/V01.mp3",
+   "sha256": "23e975a0e4f7110653b45f71a4568b17e4b65a2b5ce9c6b263a6cb92bc8e1b08",
+   "bytes": 105358,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "hirsQClmI4g5Qr0G00Yy"
+  },
+  {
+   "path": "audio/V02.mp3",
+   "sha256": "b2e4903164db84588e457dd0143d30ac48d09854aa47501bac781430478bce23",
+   "bytes": 119151,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "JvyIHOHq9selpAWZqew2"
+  },
+  {
+   "path": "audio/V03.mp3",
+   "sha256": "100fb3875dfa9c24b7b965a8a60ebb8bbb87430fcb4c15888b6e877ae4ff880c",
+   "bytes": 124584,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "VCSh423YWXkxUxW8ou52"
+  },
+  {
+   "path": "audio/V04.mp3",
+   "sha256": "5822cd66d3fd6520b1b2bbb264559e7ae986b590688388caa4fa60f7ca9bf2e1",
+   "bytes": 147572,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "ybMQjCnOqbmEllviF9Ij"
+  },
+  {
+   "path": "audio/V05.mp3",
+   "sha256": "26ca6c2479b445dc6486a0068fad711a3f9479829d0db600f758dd052f3e477e",
+   "bytes": 107866,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "bRigiUBjwtUBF7iyqHaE"
+  },
+  {
+   "path": "audio/V06.mp3",
+   "sha256": "d1e5c94745d9861086f49b6cffe67dd99520c4142f60b5ccb1ab391cca15788f",
+   "bytes": 105358,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "htL1j0vNubyl7Jpd6Kd4"
+  },
+  {
+   "path": "audio/V07.mp3",
+   "sha256": "8e2d441205409a9155387932c45e1a299dd9b8d98c4170561bc51f63f67bdce9",
+   "bytes": 152587,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "xSLf4Rj7dxIfJOcSLVoJ"
+  },
+  {
+   "path": "audio/V08.mp3",
+   "sha256": "2b2b41a1979dc18e75998553befcb7927a616fcfed7ade73718f70ee629a8ecc",
+   "bytes": 173067,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "z6htqMHIykJOAsp3iD5y"
+  },
+  {
+   "path": "audio/V09.mp3",
+   "sha256": "7820720bf7d653030eb50c529701166d6dcf9f2141629e4caba896c621a83b25",
+   "bytes": 116643,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "pepBdrF1ItecJ9RDbggl"
+  },
+  {
+   "path": "audio/V10.mp3",
+   "sha256": "a60f19a9cf8f607cec8a54e41c56523dd062d284ea1f843a998a47e10b9f1820",
+   "bytes": 111627,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "US2UGRoQ33M7PlPJFLBU"
+  },
+  {
+   "path": "audio/V11.mp3",
+   "sha256": "291af846e00652badbeefbf419d26ad6a8489f07f1691e0f7c5463fda9e99dfa",
+   "bytes": 157603,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "TYN1szGm1RHO0WlfjBcS"
+  },
+  {
+   "path": "audio/V12.mp3",
+   "sha256": "fd0af1b09c17a8fcd18ae73849ea538dabb6676155c93ba3bb62b9685a673548",
+   "bytes": 183516,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "mVElvQk3NKJvd0tSbJyK"
+  },
+  {
+   "path": "audio/V13.mp3",
+   "sha256": "e444958e21f6ea06e6965be2793f2d6748b9b1eabb09ffd4e3985723a6ab2b22",
+   "bytes": 129600,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "YkzfiASfUW1qQWcS2GoR"
+  },
+  {
+   "path": "audio/V14.mp3",
+   "sha256": "398928d0b9e0655671273940a808b18b3696fee147a6804585708c63f4c1f44a",
+   "bytes": 117897,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "GiTw1mfpcyQwmJp9Keia"
+  },
+  {
+   "path": "audio/V15.mp3",
+   "sha256": "64ea3fe85aa9b431d31e67f6ceb574bcfcfba55418512fdec4d16b53ec8e13c4",
+   "bytes": 160111,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "LLwDvq3qznSfyvgGZMXu"
+  },
+  {
+   "path": "audio/V16.mp3",
+   "sha256": "6ef4948ea72f9db4bbd5892361412db40e73777eded33c323b0ce84689583bf2",
+   "bytes": 152587,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "50rTabtJfpUDwdtUyDDP"
+  },
+  {
+   "path": "audio/V17.mp3",
+   "sha256": "4865cd438d19bc5951ef0811097a976325b092a57468069518379a6742eab298",
+   "bytes": 140884,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "DLDF4rbu5CsBlSifbVvR"
+  },
+  {
+   "path": "audio/V18.mp3",
+   "sha256": "aee3e663d4196752037f654fd141685ef924bb8195ba5383f0f25165d7c233a1",
+   "bytes": 176829,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "9eaBeB1tdYsGYLGC5iJO"
+  },
+  {
+   "path": "audio/V19.mp3",
+   "sha256": "47597e0ad3453eaba1ee190da3f9cddf70ba92e40c84d34685697691b994a6f7",
+   "bytes": 96163,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "3TkT0rpPec1j8Aki3j2y"
+  },
+  {
+   "path": "audio/V20.mp3",
+   "sha256": "cf02479137892d1a5e03a1367b3c4210bf13f3fa95e340b7f6f18ffca139b502",
+   "bytes": 119151,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "lp6EqJb4sTRtQuJuAJZE"
+  },
+  {
+   "path": "audio/V21.mp3",
+   "sha256": "9b13a40966386933b707b2e96b24046485d83a65b1e3785fed43232c85f2ce1a",
+   "bytes": 46426,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "cFuBgjtPpKLDT5B4ta5E"
+  },
+  {
+   "path": "audio/V22.mp3",
+   "sha256": "c00c5075d88c135b9e30029ad9a64941b779fce49c647550413813998d3d3ec4",
+   "bytes": 74429,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "RCaSshIKURww8sxnnHVL"
+  },
+  {
+   "path": "audio/lines.json",
+   "sha256": "ade6649993cda74cb019db510dc3ee96c8e627bbd026b513c5171b7c7f287f57",
+   "bytes": 35671,
+   "stage": "record"
+  },
+  {
+   "path": "music/music-175s-from-rec-15.mp3",
+   "sha256": "7aaa7f45f1f54b745a3ab1e2c89e5ad7b324710e850f72d3169eaa1cc28ce4f2",
+   "bytes": 4218514,
+   "stage": "music (reused from rec-15)",
+   "processor": "ElevenLabs p-el-music",
+   "world": "trainedAlgorithmicMedia",
+   "job": "JrwYR92EnXW6VJibi7ed"
+  },
+  {
+   "path": "source/article.html",
+   "sha256": "089f7d83bd6f1527bfbd471b5e6e1b2348c16dea6dbbc2dbb0eda45e047ee6ac",
+   "bytes": 50043,
+   "stage": "source (the article and its diagrams)",
+   "world": "digitalCreation"
+  },
+  {
+   "path": "source/article.md",
+   "sha256": "47c53e8e2230e433fc6f47b63de7c82ce0a42cbb385f93e0d99d9d8b0346e816",
+   "bytes": 20130,
+   "stage": "source (the article and its diagrams)",
+   "world": "digitalCreation"
+  },
+  {
+   "path": "source/images/cover.jpg",
+   "sha256": "5cee3b5f2dbc69ff6154950023e0bab38e83e5ac88a4a57885246ba59ac0e029",
+   "bytes": 205550,
+   "stage": "source (the article and its diagrams)",
+   "world": "digitalCreation"
+  },
+  {
+   "path": "source/images/si-n-container.webp",
+   "sha256": "f87f68fe8b0f3def732138af9820615569f58ce801bc8bc83d20c3ea44febe37",
+   "bytes": 202888,
+   "stage": "article illustration",
+   "processor": "image model credited by the article (p-newsroom-img)",
+   "world": "trainedAlgorithmicMedia"
+  },
+  {
+   "path": "source/images/si-n-courier.webp",
+   "sha256": "5d51535c1f4a3d897769dae7d6179a310582f0bb8d6bf10aae1de5ff7f14d04e",
+   "bytes": 213232,
+   "stage": "article illustration",
+   "processor": "image model credited by the article (p-newsroom-img)",
+   "world": "trainedAlgorithmicMedia"
+  },
+  {
+   "path": "source/images/si-n-desktop.webp",
+   "sha256": "d4fdc3c9f3bae0313b96607937914bea06223b063d21eeb2ff5939ee442e26a1",
+   "bytes": 148554,
+   "stage": "article illustration",
+   "processor": "image model credited by the article (p-newsroom-img)",
+   "world": "trainedAlgorithmicMedia"
+  },
+  {
+   "path": "source/images/si-prop.webp",
+   "sha256": "55e7c27c351ee1f98a4893bd32db93cb6e01c969dbbef2bfef10c3413a7fcaf1",
+   "bytes": 48802,
+   "stage": "source (the article and its diagrams)",
+   "world": "digitalCreation"
+  },
+  {
+   "path": "source/images/si-reach.webp",
+   "sha256": "03dcef7ab4f220e97d41797da4f8e8e64de1198cc336a8fc3849f08583756687",
+   "bytes": 67846,
+   "stage": "source (the article and its diagrams)",
+   "world": "digitalCreation"
+  },
+  {
+   "path": "source/images/si-time.webp",
+   "sha256": "c0aa014385727dfe3200afcb951bfd0379a8a68e3712c8c3288ef428e052c1bc",
+   "bytes": 40254,
+   "stage": "source (the article and its diagrams)",
+   "world": "digitalCreation"
+  },
+  {
+   "path": "work/v1.0/README.md",
+   "sha256": "fa959655cb5b3282844a33bce65ecddae241fd4f2893756317cd53aa20e5f02f",
+   "bytes": 256,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/post-brief.md",
+   "sha256": "92d5d3add19093055bbb06eafcb30d7b64c86581ab3f61298a994a36be164c57",
+   "bytes": 3509,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/provenance.md",
+   "sha256": "d8547ed0f603145fd1d775960ddd660826d7946d83f93ed230f17a9d4a37389f",
+   "bytes": 7246,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-17-v1.0-L.mp4",
+   "sha256": "436e4582d6005c68bba3f21ded596c96302348f9e9828bc70a4a3219eb2f3536",
+   "bytes": 48762456,
+   "stage": "release v1.0",
+   "world": "compositeWithTrainedAlgorithmicMedia",
+   "processor": "headless browser render p-render, ffmpeg p-encode"
+  },
+  {
+   "path": "work/v1.0/rec-17-v1.0-P.mp4",
+   "sha256": "e05f52cc9e8b96a2393c635b779c575f33a9dbaca0147bdd669b59c4840e4356",
+   "bytes": 48760953,
+   "stage": "release v1.0",
+   "world": "compositeWithTrainedAlgorithmicMedia",
+   "processor": "headless browser render p-render, ffmpeg p-encode"
+  },
+  {
+   "path": "work/v1.0/rec-17-v1.0-thumb-L.jpg",
+   "sha256": "3f29e60d4e50e7a77299e485589d8d0582d39daed2e39cfe66a8088ea088c880",
+   "bytes": 254343,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-17-v1.0-thumb-P.jpg",
+   "sha256": "57d6b4a24288f758960feb329655be903c16491d5bc065ccf0b3743b133af527",
+   "bytes": 262908,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-17-v1.0.srt",
+   "sha256": "2b659c473001ab9ee30c9e4f53452389cf5319b0294a1048fbd79ea077c16321",
+   "bytes": 3387,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-17-v1.0.vtt",
+   "sha256": "d0fb6cefd2ff33c0e3cd7bd84b4e40a1460b535e398b4fe236a08eabfc955928",
+   "bytes": 3293,
+   "stage": "release v1.0 record"
+  }
+ ],
+ "not_signed": [
+  "Dinis's request and approval are his typed words, quoted verbatim, not signed with his own key",
+  "the article's illustrations carry no credentials of their own; recorded by hash",
+  "the containers have no device identity",
+  "times come from session records, not a trusted time-stamp",
+  "processors are named by platform with an opaque id; no model names until Dinis decides"
+ ]
+}
