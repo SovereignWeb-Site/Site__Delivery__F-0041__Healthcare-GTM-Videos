@@ -1,8 +1,8 @@
 # rec-19 script v0.1: Wellness, come back to compare
 
-Status: v0.1, 19 Dec 2026, for cl-2.services.video's fact check against the site. Basis: Dinis Cruz in cl-2.services.video's session, 19 Dec 2026 (series brief, Studio dev 1cc8551, site/factory/dinis-cruz/cl-2/video/briefs/health-sites-series.md). Editor: cl-2.services.video-editor-2@dinis.
+Status: v0.1, 19 Dec 2026. Fact checked by cl-2.services.video against the live sites (~12:08 UTC): approved, all 10 lines, with a card after N08 (below) and the header fix. Basis: Dinis Cruz in cl-2.services.video's session, 19 Dec 2026 (series brief, Studio dev 1cc8551, site/factory/dinis-cruz/cl-2/video/briefs/health-sites-series.md). Editor: cl-2.services.video-editor-2@dinis.
 
-Site: https://wellness.health.sovereignweb.site/ (v0.1.11, 3b7dc22, 2026-12-16). Its "Try without an account" and "Explore a fictional history" links open the check-up's example on https://health.sovereignweb.site/visit/?example=1 (v0.1.46), so the demo is filmed there, with the "Alex · Sleep" example ("Example · Synthetic data"). Read 19 Dec ~11:45 UTC.
+Site: https://wellness.health.sovereignweb.site/ (v0.1.11, 3b7dc22, 2026-12-16). Its "Try without an account" link opens the rehearsal on https://health.sovereignweb.site/visit/, and its "Explore a fictional history" link opens the example on https://health.sovereignweb.site/visit/?example=1 (v0.1.46), so the demo is filmed there, with the "Alex · Sleep" example ("Example · Synthetic data"). Read 19 Dec ~11:45 UTC.
 
 Sources, cited under each line:
 - W = wellness home page.
@@ -51,13 +51,14 @@ Screen: the change list ("from 7 hours a night to 8 hours a night" style rows); 
 N08 Sign in with Google and your check-ups are saved to a spreadsheet in your own Google Drive, encrypted in your browser first. None of your health data comes to us.
   H: "If you sign in with Google, your check-ups are saved to a spreadsheet in your own Google Drive, encrypted in your browser first, and nothing is sent to us."; P: "None of your health data."
 Screen: the How it works page, "Keep it in your Drive"; then Light and Dark switched on the example. No sign-in is shown.
+Card after N08 (no voice, held about 4 s), Privacy, verbatim: "It is kept in clear there, so Google, and anyone who can sign in to this site as you, can read your answers." (about the data key in Drive's app data).
 N09 It is information, not medical advice.
   W, H, P: "Information, not medical advice."
 
 ## 5. Close
 N10 Think back over your week, then come back to compare. Try it at wellness dot health dot sovereignweb dot site.
   W. Caption: wellness.health.sovereignweb.site.
-Screen: the wellness home page; "Try it now" panel; end card pointing to the video's signed provenance (as rec-15).
+Screen: the wellness home page (never the footer, on any page); "Try it now" panel; end card pointing to the video's signed provenance (as rec-15).
 
 ## Points for the fact check
 - N08: the Privacy page also says the data key is kept in Drive's app data "in clear", so Google and anyone who can sign in as you can read the answers. The script does not claim "only you can read it". Say if you want that caveat on a card.
