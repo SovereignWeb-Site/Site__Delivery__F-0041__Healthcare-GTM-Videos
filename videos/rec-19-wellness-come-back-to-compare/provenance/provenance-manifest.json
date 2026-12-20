@@ -1,0 +1,1032 @@
+{
+ "manifest": "rec-19 Wellness: come back to compare, provenance manifest v1",
+ "made": "2026-12-20 by cl-2.services.video@dinis, after its three-pass check",
+ "vault": "1xbx1xfl",
+ "five_identities": {
+  "world": "screen capture of the public site wellness.health.sovereignweb.site (demo on health.sovereignweb.site) (fictional and synthetic examples only) with generated narration and music; IPTC compositeWithTrainedAlgorithmicMedia; no generated footage",
+  "actors": [
+   {
+    "id": "Dinis Cruz",
+    "role": "owner of the site, approver"
+   },
+   {
+    "id": "cl-2.services.video@dinis",
+    "role": "lead, brief, fact check, voice and music, checks, this manifest",
+    "signing_key": "sha256:3d03ba6a318e1bf7"
+   },
+   {
+    "id": "cl-2.services.video-editor-2@dinis",
+    "role": "script, capture, build, captions, OCR"
+   }
+  ],
+  "devices": [
+   {
+    "id": "account B cloud containers",
+    "role": "capture, render, encode, check; no camera or microphone"
+   }
+  ],
+  "processors": [
+   {
+    "id": "p-el-tts",
+    "platform": "ElevenLabs",
+    "kind": "speech",
+    "voice": "Clara V (0ggs85h7hrWz8ExXnsBc)"
+   },
+   {
+    "id": "p-el-music",
+    "platform": "ElevenLabs",
+    "kind": "music, instrumental"
+   },
+   {
+    "id": "p-capture",
+    "platform": "headless browser",
+    "kind": "screen capture of the public site"
+   },
+   {
+    "id": "p-encode",
+    "platform": "ffmpeg"
+   },
+   {
+    "id": "p-ocr",
+    "platform": "tesseract"
+   },
+   {
+    "id": "p-local-stt",
+    "platform": "local speech-to-text",
+    "kind": "pronunciation spot check"
+   }
+  ],
+  "time": [
+   [
+    "asked",
+    "2026-12-19, before 11:37Z",
+    "So let's do the first 3 or 4, and let's see what they look like"
+   ],
+   [
+    "series brief",
+    "2026-12-19T11:37Z",
+    "Studio 1cc8551"
+   ],
+   [
+    "script fact-checked",
+    "2026-12-19, before 11:56Z"
+   ],
+   [
+    "voice and music",
+    "2026-12-19T11:56Z",
+    "ElevenLabs generation times"
+   ],
+   [
+    "v0.1 to the vault",
+    "2026-12-19T17:47Z",
+    "vault ce0322032117"
+   ],
+   [
+    "approval",
+    "2026-12-20T01:45Z",
+    "Dinis in editor-2's session, read from its transcript"
+   ],
+   [
+    "v1.0 to the vault",
+    "2026-12-20T05:02Z",
+    "vault e9f226ea3d40; scroll jitter fixed"
+   ]
+  ]
+ },
+ "entities": [
+  {
+   "path": "assets.md",
+   "sha256": "dac8ef52519effb2695d6b16b524cbd95329a8a43f4fee0068f645cfa2fa9498",
+   "bytes": 1158,
+   "stage": "record"
+  },
+  {
+   "path": "audio/N01.mp3",
+   "sha256": "83c216a8c145f63a7f0ceabc5eca3c323a07547cea8f1db6a49332f1424441b6",
+   "bytes": 130853,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "i5QRx1pc0G7DDk1XAWST"
+  },
+  {
+   "path": "audio/N02.mp3",
+   "sha256": "1f9a8dc4a0b03ea748d97762bc139c83e35740a1804279d12eb2c202707e0b8c",
+   "bytes": 152587,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "asyZNwYKP30UFvzXeU3j"
+  },
+  {
+   "path": "audio/N03.mp3",
+   "sha256": "1166b3ac91b07ff5e2cd20090a3966e75da24fe107fcccaaadea7d19edd34b4d",
+   "bytes": 186024,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "AG9kICLLXWXdaKWyM0cu"
+  },
+  {
+   "path": "audio/N04.mp3",
+   "sha256": "610f78ffc986099cad0186e969eac5e3d93197b6b4153807e237c0de2a666436",
+   "bytes": 142556,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "IzFeKV9I5w7NsgVQPibZ"
+  },
+  {
+   "path": "audio/N05.mp3",
+   "sha256": "c27df849db9be693c3615a9ae4c27c41267238486160bc2b655e7e01568f4355",
+   "bytes": 135869,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "ojnsw5ViYZlqh9q4VruG"
+  },
+  {
+   "path": "audio/N06.mp3",
+   "sha256": "28db933556e36778735882d9312661a7fb8f91f522a1b442ba4dd408d9d69a34",
+   "bytes": 153841,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "QE0D0OTYmk25aewflJtt"
+  },
+  {
+   "path": "audio/N07.mp3",
+   "sha256": "90f4733f9edf60ec1ce0a7df8ba9e436f10bce6510a903f37ec0295794768737",
+   "bytes": 207758,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "bEnorOgRqsc7KFcZWVTH"
+  },
+  {
+   "path": "audio/N08.mp3",
+   "sha256": "21a489dacae1b34f695d96b6faffa31fb60d841ae2730701fc38867399293439",
+   "bytes": 178083,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "ic8Br78AXyKhljIuoyNO"
+  },
+  {
+   "path": "audio/N09.mp3",
+   "sha256": "21639d482ee43d2b818fb1a84d9af18597a7bfd92fa505f992ea51be851e0b7e",
+   "bytes": 69413,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "LluclRtDDRaSbj7bb9tx"
+  },
+  {
+   "path": "audio/N10.mp3",
+   "sha256": "2ab63c2a44f90e19b0f5d733047a2e20371056078cd095532e7b3f8c6450360a",
+   "bytes": 146318,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "BGhp0jvXwSCe3nYNkdv3"
+  },
+  {
+   "path": "audio/lines.json",
+   "sha256": "5f21c81309f1c190164f227cff638c392fabbf26d7b2176982e5303019ff0e76",
+   "bytes": 17211,
+   "stage": "record"
+  },
+  {
+   "path": "music/music-95s.mp3",
+   "sha256": "624a56ddab0359eab4cc501aef65d661f8817d78b7a6c720e14ea412d8feb2af",
+   "bytes": 2298706,
+   "stage": "music",
+   "processor": "ElevenLabs p-el-music",
+   "world": "trainedAlgorithmicMedia",
+   "job": "rkK2zCQlRuQ5hH90S01Z"
+  },
+  {
+   "path": "music/music.json",
+   "sha256": "b8a041d93a104fc9324c288452ea3e7f27da4d115376f57a7b2860a1f7c46bb0",
+   "bytes": 447,
+   "stage": "record"
+  },
+  {
+   "path": "work/v0.1/build/built.txt",
+   "sha256": "ff8da20aa13ac720ecbffbbb2514e312d7080907495b2a8e7d9b76e596b14bc6",
+   "bytes": 18,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/capture.js",
+   "sha256": "40a193acacf3ad0961b2d08eca93c03a13362cb1e7fa5ef80b13a9422a610eeb",
+   "bytes": 8073,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ctrl.js",
+   "sha256": "88b44305760efc9a0fea4eb85c25a74c6dd4a3fb274c2e268db2e6c68af52e1e",
+   "bytes": 1711,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/cuestarts.json",
+   "sha256": "b9575e2ff5c87fcf605c9d0dba730134db486a72c3b1b11dcd23c64f14956876",
+   "bytes": 187,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/film.html",
+   "sha256": "7f83e028651c4b00d75252cde2932ac2a3a12d6a45ad79203d34e403de71ce8f",
+   "bytes": 12184,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/mix.py",
+   "sha256": "354bfb9191c976d98f14394ac110230370455d1d6e54d46a476b297c8c590898",
+   "bytes": 1801,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/mktl.py",
+   "sha256": "7b99f2152e7dc47d2a71489285a3b34999335800a2bdf498197f1ff45a708bc3",
+   "bytes": 7498,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr01.sh",
+   "sha256": "4f0301f82e76116fff2342025f06d5a61ff5c3307e70017eaa50e3211e02998a",
+   "bytes": 674,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr_check.sh",
+   "sha256": "b6bd3380c9edbd2f7c424a0c7ff21141f5c7a8b83c0d42e6c93adfb44c5f4479",
+   "bytes": 638,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr_check2.sh",
+   "sha256": "3bc86892f77392f8750bdde4e89834c4687734bc080999aef775339774765cf9",
+   "bytes": 673,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr_check3.sh",
+   "sha256": "838f659c5c529f65bddd9342d1dd365b02a8d7b5ad2e212da53a8ed446d2a070",
+   "bytes": 681,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr_check4.sh",
+   "sha256": "75427d4fdfaefb504383eeff02e678575c5717355561bf53fd99ebefd7a554d4",
+   "bytes": 681,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr_pad.py",
+   "sha256": "fbee75e22e32093e0f41df123b1bc08a2f62f396d04bd8a3f9476bf417b28f69",
+   "bytes": 574,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr_prep9.py",
+   "sha256": "257c7aeaff4f2da70365d1bb6a4deac10750ae8817e8cafc4871e0d5f1a7c254",
+   "bytes": 450,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr_prep9d.py",
+   "sha256": "a681b6f88082b129205f0fd826dd7f56d5fe2aff0dfbafb1cd7eacaf3d548d1f",
+   "bytes": 372,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr_prep_dark.py",
+   "sha256": "13433f82d4076af71f5e3c00968b1123cb2a71b5979688cf18c4b6b76a3b6246",
+   "bytes": 333,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/probe.js",
+   "sha256": "bff7e64f8f8fa12d7632ac73fe5f5b23375762572a52e9171b24c93351530cac",
+   "bytes": 1952,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/render.sh",
+   "sha256": "5da2e6d978c85ca5f486ec2b335c652d3e05b65144c1fea9de23763cccd90d89",
+   "bytes": 383,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/shot.js",
+   "sha256": "e6e3035552865421c4c40798d520759c009b6ae04cc3c0f2ddb49ff5d0d862ee",
+   "bytes": 734,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/still.js",
+   "sha256": "48bf00464821396b4f0e6c781f2c09837bc9abe3f6737fb4803c0063adb05628",
+   "bytes": 687,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/timeline.js",
+   "sha256": "5eec98260b34084afec7491c98ae40c0320e89d75f88653e64b333c712015255",
+   "bytes": 13564,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/v01.sh",
+   "sha256": "ee7b5c3953d39c7942ef460a487241935f04fee5bdce2712d6a11b199f357f4b",
+   "bytes": 548,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/words.json",
+   "sha256": "0ef1e64e11081dcfa1866eb597f482f06b72265b80b8573c4fb5f4aa9556212a",
+   "bytes": 5638,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/changes-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/changes.mp4",
+   "sha256": "1431120cfc8afe25072aaceec264d66f828dd08b0c8d75a4807176498f9260df",
+   "bytes": 5392306,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/compare-clicks.json",
+   "sha256": "d2e3aa9e80d539fadbca46f622bd994461cc45173b32de4c685b9d40c6e87e80",
+   "bytes": 105,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/compare.mp4",
+   "sha256": "0e07e8cd549cef6eac04291df1e58eb721c76e645e99e674ec9b6123e8d30b3c",
+   "bytes": 432679,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/dark-clicks.json",
+   "sha256": "9794f1147f345054f32d8e89e3d6d4cbada5341961c420056bddf2ff7b4078ae",
+   "bytes": 19,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/dark.mp4",
+   "sha256": "ee7817701332f13283ad90b08000af538961e4c573b4ae8040043bffc953b469",
+   "bytes": 296004,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/drive-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/drive.mp4",
+   "sha256": "1d0de7f22cfd366f179032078f685edfd2c5e27ceed1816de8fd43610f1c10f9",
+   "bytes": 245078,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/example-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/example.mp4",
+   "sha256": "97f1108456c1f47a791af02d0ec9b1565c4f568255cb5bd9e3b72d876307d5a9",
+   "bytes": 130543,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/history-clicks.json",
+   "sha256": "f64a1a5b094bb40db687981402493fea6710c55b411e0298da9c758f45708de5",
+   "bytes": 116,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/history.mp4",
+   "sha256": "76c0b6c61c39f404f6044a74405c024dd95eab9f42838b917310427334ccc77d",
+   "bytes": 431516,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/home-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/home.mp4",
+   "sha256": "2e231d7085e4f83a8fea6e92e815d99a18553f6a6199e99d1e2b288607591942",
+   "bytes": 3099129,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/review-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/L/review.mp4",
+   "sha256": "7e42ba8827efd0d97278325d669faf23bed43ce9cd1d18120cb835669ff73320",
+   "bytes": 4796524,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/changes-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/changes.mp4",
+   "sha256": "8764ea421a32999e7a4b7a0d179710ce1d23596665ec39c3ca7764b6df3f94ac",
+   "bytes": 3658536,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/compare-clicks.json",
+   "sha256": "d9ea79cbf0cbc1b9d9073d51a9870ae67b973b7db51b6ef287d1af61db8d2ee4",
+   "bytes": 166,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/compare.mp4",
+   "sha256": "9062711255d6c0e3bc775d6f4a9af92bb1c3d525a618b22bf3e55068b87da9b3",
+   "bytes": 348491,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/dark-clicks.json",
+   "sha256": "9794f1147f345054f32d8e89e3d6d4cbada5341961c420056bddf2ff7b4078ae",
+   "bytes": 19,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/dark.mp4",
+   "sha256": "abe3d43446e13154983fc78c70391ef1e867009afeba6188213074fccaf5f26a",
+   "bytes": 224635,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/drive-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/drive.mp4",
+   "sha256": "273e5d5a85c57e7c89a9323f304fe8d520ddfb40bc6bacace93525a81a80a96d",
+   "bytes": 200941,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/example-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/example.mp4",
+   "sha256": "02e277b4c72afad32643a144a308b9189c2a51b73a0b9ae03b7443f6ceb011f6",
+   "bytes": 142562,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/history-clicks.json",
+   "sha256": "dbb5cd13770005b52f3d5113f9d754dc1b3d97531aab070a327daa8d505c158d",
+   "bytes": 155,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/history.mp4",
+   "sha256": "2844c6a354ce3d293e2c01663ee4f4e2cd45e31505e06cc13bef43ab9d5b1706",
+   "bytes": 355947,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/home-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/home.mp4",
+   "sha256": "491e9e20b9f0a78a2e532d9e65c66e5a7111758010b9413cd1a940e8128d1ac3",
+   "bytes": 1567736,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/review-clicks.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/capture/P/review.mp4",
+   "sha256": "1003023970cea26a2b3d2a6ddc82deeb4db3376448c0fec213a646ac23e0191e",
+   "bytes": 3708839,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/L-card.jpg",
+   "sha256": "2d8e5927ec65e31823ab301c89b297c3f6cfd3131afa548e4b65ed4fe467fdb1",
+   "bytes": 293866,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/L-page.jpg",
+   "sha256": "210f61f02c57809ff3ff8f8bf58071930808acc10db8f46a7ef13b1d162e132d",
+   "bytes": 192847,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/L-srcl.jpg",
+   "sha256": "00fe08868e4fa248f187741b29510fd9ceb697008c0c9af33237d077e9c95ddd",
+   "bytes": 180460,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/L-stamp.jpg",
+   "sha256": "fae5893f01a9f0d6d80648817c30e3d504054f84234bc0f76ef5549745e5a11e",
+   "bytes": 195660,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/L-step.jpg",
+   "sha256": "7f9eee60fc082faedad67af22eb59888f41073ab5d7506e292a9ef44f34ec625",
+   "bytes": 241809,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/P-card.jpg",
+   "sha256": "3f6badd0e010d095edef56f3d2b96b3b4085406e5acf2ca7ab094f8ce6adc23a",
+   "bytes": 288793,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/P-page.jpg",
+   "sha256": "61411dcb4d56021ce8e9f4b60c48ee093084bc0de38f2e323c25c14425eb53ce",
+   "bytes": 237219,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/P-srcl.jpg",
+   "sha256": "bd8f456e132f1531b1f40db493a2becac70c44864a2a0f48a55f999e1631681d",
+   "bytes": 246946,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/P-stamp.jpg",
+   "sha256": "50de16882f0a086ca9adbe29a1165d158697badfcb9d1a28f1fa62273d37d241",
+   "bytes": 224517,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/P-step.jpg",
+   "sha256": "309692cdf4b15883d330ad6dd2a5ab45cedc120b1f5ce619b11a26eef0299bde",
+   "bytes": 272287,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/ctrl5-ocr_check.txt",
+   "sha256": "2258e8a35df4732d2a0a8e416489854f515d664b66e617630f2739d43cc161f8",
+   "bytes": 613,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/ctrl5-ocr_check2.txt",
+   "sha256": "a825fd63a8361f6e373111f47c8d423661511a6ff3c86bb547f295654b473961",
+   "bytes": 637,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/ctrl5-ocr_check3.txt",
+   "sha256": "a15682187061de2a27cd5935c2ced664cbb59223037332d6e8732a785d41314a",
+   "bytes": 360,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control/ctrl5-ocr_check4.txt",
+   "sha256": "74ca2695ff00aa3b2431c3604033f1dcc9ea36b9335336be221a02b089faa911",
+   "bytes": 451,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/ocr-darkbg-L.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/ocr-darkbg-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/ocr-darklifted-L.txt",
+   "sha256": "87f3f6e79263822c4ac9d6368d0c6798ee2825796a185de19d0c31a9a6e2d069",
+   "bytes": 82,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/ocr-darklifted-P.txt",
+   "sha256": "8253d70573db363af69572f00a4d8ab66522439a35b7250610772e3a64e6bdb3",
+   "bytes": 33,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/ocr-lifted-L.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/ocr-lifted-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/ocr-plain-L.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/ocr-plain-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/provenance.md",
+   "sha256": "cde090003be5db626c8a807c7a606a60e4fa5328b1ebc209c460ea2086d089da",
+   "bytes": 8296,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-19-v0.1-portrait.mp4",
+   "sha256": "b32167f08983a52e9274a184fc3eb199a7b3d6ea9d77fb28137032c4119a71dd",
+   "bytes": 28807430,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-19-v0.1-portrait.srt",
+   "sha256": "000797cadb47df6688aa2b213c62a13ca7063a8b5cfc8ced9355b22a02093f92",
+   "bytes": 1466,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-19-v0.1-thumb-landscape.png",
+   "sha256": "63f6391794ed49b87048ca601e9a3681416d4cb678edc84607bcf107dac59fa2",
+   "bytes": 150761,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-19-v0.1-thumb-portrait.png",
+   "sha256": "7b5a99a8629e47d447806fcf23674694d3121abf5e072603eaa1d3db493ff2ba",
+   "bytes": 139855,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-19-v0.1.mp4",
+   "sha256": "c675d262747b5b40e340f086f6567dd74a7587cdcc980011de57ffaff474b642",
+   "bytes": 25946722,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-19-v0.1.srt",
+   "sha256": "000797cadb47df6688aa2b213c62a13ca7063a8b5cfc8ced9355b22a02093f92",
+   "bytes": 1466,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v1.0/build/README.md",
+   "sha256": "6cafcbe7cc3c0ca53ee6f38bfb58ea51c176fe6a7fbc66de8340db018bdb2cf5",
+   "bytes": 843,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/built.txt",
+   "sha256": "c24271c8740c5c2c0528b1751d4d48917e4eabcd77a83455ad92a9ddd7d56309",
+   "bytes": 18,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/film.html",
+   "sha256": "599b883aabc9eaf12b7f82036fb5ebd9bdd693b37ac73dca2777e721e53933dc",
+   "bytes": 12598,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/mktl.py",
+   "sha256": "c471a62ebab0c04f249961daefa67f533f553db5ddf59b2a2b252d9dbc322260",
+   "bytes": 7720,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/ocr10.sh",
+   "sha256": "a55fd651c69767f7215df715d631a45702d33aadfbae33b4a4a51b4f9f966350",
+   "bytes": 674,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/ocr10b.sh",
+   "sha256": "cfc0d89ed98a1874c6907f4f753b8d0d2a0102fbbe9d309aa726733306b0b61a",
+   "bytes": 297,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/pan.js",
+   "sha256": "faeb382c0b0e65cd6aa7a6c31d16c667669bafb4e0f59b58a0e8d1026629d2f2",
+   "bytes": 3604,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/timeline.js",
+   "sha256": "748235116be89b6ed057c7d85e22797485a83ae1aa6b5a1842ea7443b9405d3b",
+   "bytes": 14021,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/v10.sh",
+   "sha256": "802105a76158f4e6b572eda203f194d68caacbebe76cf3f7b21d71d1e3557725",
+   "bytes": 525,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/L/pan-changes.jpg",
+   "sha256": "24263a991fb85441e87e3258269d3a1b7cc1ae07acf475ca3f96834713402ddb",
+   "bytes": 585384,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/L/pan-changes.json",
+   "sha256": "d3e7321b89af93df5f7971a939c28b79282ea6ad3eeee8f1960d43eef15bac1e",
+   "bytes": 49,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/L/pan-home.jpg",
+   "sha256": "e4d98dcab3bd952ef3a479cfeb15c9ca2c35b4acead0ebb12764a283fbceb50e",
+   "bytes": 723808,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/L/pan-home.json",
+   "sha256": "07ac3ca9fb39a518fe300d506899a31c00a3f9bf1cde9fb53f7e808ffcaacfa9",
+   "bytes": 52,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/L/pan-review.jpg",
+   "sha256": "64e86b3ffb34e71c7d949a35a794a74f5f521b5a472e53a38207e22fb1f6a82f",
+   "bytes": 713598,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/L/pan-review.json",
+   "sha256": "83d16b60c86237eec5b1db8730a5856c72162b1513d5247bfc1b02d0d5b3002d",
+   "bytes": 50,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/P/pan-changes.jpg",
+   "sha256": "850d87f78a07941d22596a8493ff924b8d91f038306a4ff7635cb2daaa273f97",
+   "bytes": 595627,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/P/pan-changes.json",
+   "sha256": "61edad0e76c8efa64d7f9ada58666fd6804ce50423cdcb79e44513038d485cff",
+   "bytes": 50,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/P/pan-home.jpg",
+   "sha256": "77fa4b2011e38ca15521303837daa18497e7d7f222cc193055da4881ea00506b",
+   "bytes": 401356,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/P/pan-home.json",
+   "sha256": "7c3634801e2afab99adc280e3a79471aba66b545c5e054e2e1ce88ab7d129881",
+   "bytes": 52,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/P/pan-review.jpg",
+   "sha256": "b2bc605f992fe4a3e857b82dfe65bdc4d1773edffee8080737724116ee28cfb4",
+   "bytes": 733435,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/capture/P/pan-review.json",
+   "sha256": "2ba85efbae3f778f4034c269d155af9a1d35f29ea9b340457aec972cf25a6efd",
+   "bytes": 50,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/ocr-darkbg-L.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/ocr-darkbg-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/ocr-darklifted-L.txt",
+   "sha256": "3121172a13df563af43186eea2110a1670f05382e0d1f5d4c08a076b5ff8ee3f",
+   "bytes": 30,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/ocr-darklifted-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/ocr-lifted-L.txt",
+   "sha256": "da5605d5131ee701d954aeb70cd0d6dcf511a228d5ce4c719a12746c87198003",
+   "bytes": 32,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/ocr-lifted-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/ocr-plain-L.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/ocr-plain-P.txt",
+   "sha256": "5416705358fdb882df5959a4bc39047bf338942ed7cf8801c90c2a85427086aa",
+   "bytes": 33,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/stills/panocr-ocr_check.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/stills/panocr-ocr_check2.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/stills/panocr-ocr_check3.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/stills/panocr-ocr_check4.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/L-diff.txt",
+   "sha256": "27948791900815888b523a2d02f0bcc932ec17e54c3ed844d223eb83a6b15709",
+   "bytes": 224,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/P-diff.txt",
+   "sha256": "5410fc1bd1acfc57fdefd58bbd7aa87c420d5f5fa198ec8255a21a12ec0b3817",
+   "bytes": 154,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/ocr-1-L.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/ocr-1-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/ocr-2-L.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/ocr-2-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/ocr-3-L.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/ocr-3-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/ocr-4-L.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/tail/ocr-4-P.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/post-brief-v1.0.md",
+   "sha256": "868a3657e9a6218f28e95d17e15b2f96a2b65210fb360d72eaca559248758f69",
+   "bytes": 5499,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/provenance.md",
+   "sha256": "bc7ab4410daf765e1e650190aa29956018bb50ff5e3d5404d48d39653b70759f",
+   "bytes": 8865,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-19-v1.0-portrait.mp4",
+   "sha256": "870658373eb44710602741e36e3857321aac03aede6b1e6d8135f79b9c6528da",
+   "bytes": 24918851,
+   "stage": "release v1.0"
+  },
+  {
+   "path": "work/v1.0/rec-19-v1.0-portrait.srt",
+   "sha256": "000797cadb47df6688aa2b213c62a13ca7063a8b5cfc8ced9355b22a02093f92",
+   "bytes": 1466,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-19-v1.0-thumb-landscape.png",
+   "sha256": "63f6391794ed49b87048ca601e9a3681416d4cb678edc84607bcf107dac59fa2",
+   "bytes": 150761,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-19-v1.0-thumb-portrait.png",
+   "sha256": "7b5a99a8629e47d447806fcf23674694d3121abf5e072603eaa1d3db493ff2ba",
+   "bytes": 139855,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-19-v1.0.mp4",
+   "sha256": "77e30a1cef7a2144340b67008d00f1f94d997adad42b57b4163448bd2a04475c",
+   "bytes": 22638225,
+   "stage": "release v1.0"
+  },
+  {
+   "path": "work/v1.0/rec-19-v1.0.srt",
+   "sha256": "000797cadb47df6688aa2b213c62a13ca7063a8b5cfc8ced9355b22a02093f92",
+   "bytes": 1466,
+   "stage": "release v1.0 record"
+  }
+ ],
+ "not_signed": [
+  "Dinis's request and approval are his typed words, quoted verbatim, not signed with his own key",
+  "the site itself carries no credentials; its version and commit are recorded",
+  "the containers have no device identity",
+  "times come from session records, not a trusted time-stamp",
+  "processors are named by platform with an opaque id; no model names until Dinis decides"
+ ]
+}

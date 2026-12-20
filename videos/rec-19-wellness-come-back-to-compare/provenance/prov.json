@@ -1,0 +1,199 @@
+{
+ "prefix": {
+  "sw": "https://sovereignwebsite.org/ns#"
+ },
+ "agent": {
+  "sw:dinis": {
+   "prov:label": "Dinis Cruz (owner)"
+  },
+  "sw:video": {
+   "prov:label": "cl-2.services.video@dinis"
+  },
+  "sw:ed0": {
+   "prov:label": "cl-2.services.video-editor-2@dinis"
+  },
+  "sw:p-el-tts": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "ElevenLabs (speech)"
+  },
+  "sw:p-el-music": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "ElevenLabs (music)"
+  },
+  "sw:p-capture": {
+   "prov:type": "prov:SoftwareAgent",
+   "prov:label": "headless browser + ffmpeg"
+  }
+ },
+ "entity": {
+  "sw:site": {
+   "prov:label": "wellness.health.sovereignweb.site (demo on health.sovereignweb.site) v0.1.11 / v0.1.46"
+  },
+  "sw:ask": {
+   "prov:label": "ask"
+  },
+  "sw:script": {
+   "prov:label": "script (fact-checked)"
+  },
+  "sw:voice": {
+   "prov:label": "10 voice lines"
+  },
+  "sw:music": {
+   "prov:label": "music 95 s"
+  },
+  "sw:capture": {
+   "prov:label": "screen capture (synthetic examples)"
+  },
+  "sw:v0.1": {
+   "prov:label": "v0.1 (review)"
+  },
+  "sw:yes": {
+   "prov:label": "\"I think this is great. Can we just make it the final version and publish it?\""
+  },
+  "sw:v1.0": {
+   "prov:label": "v1.0 landscape + portrait (released)"
+  }
+ },
+ "activity": {
+  "sw:write-script": {},
+  "sw:fact-check": {},
+  "sw:make-voice": {},
+  "sw:make-music": {},
+  "sw:capture-site": {},
+  "sw:build-v0.1": {},
+  "sw:build-v1.0": {},
+  "sw:check": {}
+ },
+ "wasGeneratedBy": {
+  "_:g0": {
+   "prov:entity": "sw:script",
+   "prov:activity": "sw:write-script"
+  },
+  "_:g1": {
+   "prov:entity": "sw:voice",
+   "prov:activity": "sw:make-voice"
+  },
+  "_:g2": {
+   "prov:entity": "sw:music",
+   "prov:activity": "sw:make-music"
+  },
+  "_:g3": {
+   "prov:entity": "sw:capture",
+   "prov:activity": "sw:capture-site"
+  },
+  "_:g4": {
+   "prov:entity": "sw:v0.1",
+   "prov:activity": "sw:build-v0.1"
+  },
+  "_:g5": {
+   "prov:entity": "sw:v1.0",
+   "prov:activity": "sw:build-v1.0"
+  }
+ },
+ "used": {
+  "_:u0": {
+   "prov:activity": "sw:write-script",
+   "prov:entity": "sw:ask"
+  },
+  "_:u1": {
+   "prov:activity": "sw:write-script",
+   "prov:entity": "sw:site"
+  },
+  "_:u2": {
+   "prov:activity": "sw:fact-check",
+   "prov:entity": "sw:script"
+  },
+  "_:u3": {
+   "prov:activity": "sw:fact-check",
+   "prov:entity": "sw:site"
+  },
+  "_:u4": {
+   "prov:activity": "sw:make-voice",
+   "prov:entity": "sw:script"
+  },
+  "_:u5": {
+   "prov:activity": "sw:capture-site",
+   "prov:entity": "sw:site"
+  },
+  "_:u6": {
+   "prov:activity": "sw:build-v0.1",
+   "prov:entity": "sw:voice"
+  },
+  "_:u7": {
+   "prov:activity": "sw:build-v0.1",
+   "prov:entity": "sw:music"
+  },
+  "_:u8": {
+   "prov:activity": "sw:build-v0.1",
+   "prov:entity": "sw:capture"
+  },
+  "_:u9": {
+   "prov:activity": "sw:build-v1.0",
+   "prov:entity": "sw:v0.1"
+  },
+  "_:u10": {
+   "prov:activity": "sw:build-v1.0",
+   "prov:entity": "sw:yes"
+  },
+  "_:u11": {
+   "prov:activity": "sw:check",
+   "prov:entity": "sw:v1.0"
+  }
+ },
+ "wasAssociatedWith": {
+  "_:w0": {
+   "prov:activity": "sw:write-script",
+   "prov:agent": "sw:ed0"
+  },
+  "_:w1": {
+   "prov:activity": "sw:fact-check",
+   "prov:agent": "sw:video"
+  },
+  "_:w2": {
+   "prov:activity": "sw:make-voice",
+   "prov:agent": "sw:video"
+  },
+  "_:w3": {
+   "prov:activity": "sw:make-voice",
+   "prov:agent": "sw:p-el-tts"
+  },
+  "_:w4": {
+   "prov:activity": "sw:make-music",
+   "prov:agent": "sw:video"
+  },
+  "_:w5": {
+   "prov:activity": "sw:make-music",
+   "prov:agent": "sw:p-el-music"
+  },
+  "_:w6": {
+   "prov:activity": "sw:capture-site",
+   "prov:agent": "sw:ed0"
+  },
+  "_:w7": {
+   "prov:activity": "sw:capture-site",
+   "prov:agent": "sw:p-capture"
+  },
+  "_:w8": {
+   "prov:activity": "sw:build-v0.1",
+   "prov:agent": "sw:ed0"
+  },
+  "_:w9": {
+   "prov:activity": "sw:build-v1.0",
+   "prov:agent": "sw:ed0"
+  },
+  "_:w10": {
+   "prov:activity": "sw:check",
+   "prov:agent": "sw:video"
+  }
+ },
+ "wasAttributedTo": {
+  "_:a0": {
+   "prov:entity": "sw:ask",
+   "prov:agent": "sw:dinis"
+  },
+  "_:a1": {
+   "prov:entity": "sw:yes",
+   "prov:agent": "sw:dinis"
+  }
+ }
+}
