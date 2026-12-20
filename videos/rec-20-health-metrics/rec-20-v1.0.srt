@@ -1,0 +1,72 @@
+1
+00:00:01,400 --> 00:00:04,790
+Health metrics: your records, in one place.
+
+2
+00:00:05,280 --> 00:00:09,160
+And that place is your own Google Drive, not our servers.
+
+3
+00:00:10,046 --> 00:00:15,176
+Add blood tests, scans, videos, photos, measurements and notes.
+
+4
+00:00:15,846 --> 00:00:19,956
+Everything goes into a folder in your Drive, with a sheet that lists what
+
+5
+00:00:19,906 --> 00:00:21,706
+each one is and when.
+
+6
+00:00:22,296 --> 00:00:27,026
+This is the demo. Its records are fictional, kept in the page's memory,
+
+7
+00:00:27,316 --> 00:00:29,296
+and nothing is sent to Google.
+
+8
+00:00:30,354 --> 00:00:35,684
+Here is the part worth seeing: a month of made-up readings in a CSV file.
+
+9
+00:00:36,174 --> 00:00:39,624
+The file is read here in your browser and never uploaded.
+
+10
+00:00:40,194 --> 00:00:42,314
+One click, and they become a chart.
+
+11
+00:00:43,775 --> 00:00:47,305
+Weight, resting heart rate, sleep or steps.
+
+12
+00:00:47,955 --> 00:00:53,465
+Then see everything as a list or a timeline, filter it, open it, or delete
+
+13
+00:00:53,415 --> 00:00:54,095
+it.
+
+14
+00:00:55,641 --> 00:01:00,811
+No AI looks at your data here. No cookies, analytics or advertising.
+
+15
+00:01:01,741 --> 00:01:06,271
+Sign-in asks only for the files this site creates; it cannot see anything
+
+16
+00:01:06,221 --> 00:01:07,581
+else in your Drive.
+
+17
+00:01:08,483 --> 00:01:10,673
+Information, not medical advice.
+
+18
+00:01:11,323 --> 00:01:15,483
+Try the demo at metrics.health.sovereignweb.site
+
