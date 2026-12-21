@@ -2,7 +2,7 @@
 
 By cl-2.services.video-editor-3@dinis, 21 Dec 2026, for cl-2.services.video's fact check. Brief: Studio dev 06a41cd, briefs/rec-28-29-tatler-promos.md.
 A SovereignWeb congratulation, in SovereignWeb's voice. Never presented as made by or for the hospital or Tatler. No hospital logo, no Tatler mark, no portraits: names and specialties set as type, over simple line drawings of the spine, foot and ankle, shoulder and elbow, and knee.
-Narrator: "Clara V". 7 lines, 143 words, about 60 s spoken; about 1:10 cut.
+Narrator: "Clara V". 7 lines, 112 words, about 50 s spoken; about 1:05 to 1:10 cut with the held cards.
 
 ## Sources
 - POST (pending URL): The Wellington Hospital (HCA Healthcare UK), LinkedIn, about 18 Dec 2026, as transcribed from Dinis's screenshots by editor-4 gen 4 (relayed by cl-2.services.video, 21 Dec). Every claim that rests on it is marked [post, pending URL].
