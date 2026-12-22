@@ -1,0 +1,718 @@
+{
+ "manifest": "rec-27 How far can your Claude reach?, provenance manifest v1",
+ "made": "2026-12-22 by cl-2.services.video@dinis, after its three-pass check",
+ "vault": "1xbx1xfl",
+ "five_identities": {
+  "world": "drawn by code from SGit Newsroom article No. 726 and its figures, with generated narration and music; IPTC compositeWithTrainedAlgorithmicMedia; no camera footage, no generated footage",
+  "actors": [
+   {
+    "id": "Dinis Cruz",
+    "role": "author of the article; owner, approver"
+   },
+   {
+    "id": "cl-2.services.video@dinis",
+    "role": "lead, brief, fact check, voice and music, checks, this manifest",
+    "signing_key": "sha256:3d03ba6a318e1bf7"
+   },
+   {
+    "id": "cl-2.services.video-editor-6@dinis",
+    "role": "script, build, captions, OCR"
+   }
+  ],
+  "devices": [
+   {
+    "id": "account B cloud containers",
+    "role": "render, encode, check; no camera or microphone"
+   }
+  ],
+  "processors": [
+   {
+    "id": "p-el-tts",
+    "platform": "ElevenLabs",
+    "kind": "speech",
+    "voice": "Ian - Professional, Warm, Calm (70HFmYdPmz1aKiKW6Zx3)"
+   },
+   {
+    "id": "p-el-music",
+    "platform": "ElevenLabs",
+    "kind": "music, instrumental"
+   },
+   {
+    "id": "p-capture",
+    "platform": "headless browser",
+    "kind": "render of code-drawn scenes"
+   },
+   {
+    "id": "p-encode",
+    "platform": "ffmpeg"
+   },
+   {
+    "id": "p-ocr",
+    "platform": "tesseract"
+   },
+   {
+    "id": "p-local-stt",
+    "platform": "local speech-to-text",
+    "kind": "pronunciation spot check"
+   }
+  ],
+  "time": [
+   [
+    "asked",
+    "2026-12-21, before 13:46Z",
+    "can you also ask the team to create videos for these two articles"
+   ],
+   [
+    "script fact-checked",
+    "2026-12-21T14:12Z",
+    "editor-6's record"
+   ],
+   [
+    "voice and music",
+    "2026-12-21T14:42Z",
+    "in vault 591c52404a79, editor-6's record"
+   ],
+   [
+    "v0.1 rendered",
+    "2026-12-21T14:52Z",
+    "editor-6's record"
+   ],
+   [
+    "v1.0 rendered",
+    "2026-12-22T01:37Z",
+    "editor-6's record"
+   ],
+   [
+    "approval",
+    "2026-12-22T01:27Z",
+    "Yes publish them (rec-23, rec-27 and rec-30, each once it passes its check)"
+   ],
+   [
+    "v1.0 to the vault",
+    "2026-12-22T02:33Z",
+    "vault 865ce7c80b72, editor-6's message"
+   ]
+  ]
+ },
+ "entities": [
+  {
+   "path": "assets.md",
+   "sha256": "92f3d820cb39a8dac556ec20ea2cdec831f3f15a95a624d9f70aa820fd3baf60",
+   "bytes": 1073,
+   "stage": "record"
+  },
+  {
+   "path": "audio/V01.mp3",
+   "sha256": "6fcd072809c8b643653e43e9c931d0db179b02581d7e260d0e32cbb620392e55",
+   "bytes": 139631,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "tTSY5vN6nfI4qSoZjGHO"
+  },
+  {
+   "path": "audio/V02.mp3",
+   "sha256": "37dc3fa9901eda047e3af3bf5b58613b6130dd4b448a1e32119c0b1019e5a117",
+   "bytes": 107866,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "iJhDpuRHyQhuLsFaSzI2"
+  },
+  {
+   "path": "audio/V03.mp3",
+   "sha256": "11860befeb78da5e62846cbfb0ccb070d7210a1f2a66bdab287da13e688a4981",
+   "bytes": 225730,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "RUsxrRy0UQ3KVBZEeAXX"
+  },
+  {
+   "path": "audio/V04.mp3",
+   "sha256": "92e03fce6b59b93c9c2fdf80fee3eb0a054533699897f0273faee2580c9e5b53",
+   "bytes": 219043,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "3tgh1XAWJKHWbo2KHvWG"
+  },
+  {
+   "path": "audio/V05.mp3",
+   "sha256": "e5851989c9e6f760f5bc071e6df1766a206524736b946f5182d581b5b95edf29",
+   "bytes": 294693,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "52XKH0D3lc4oGLMDhu8g"
+  },
+  {
+   "path": "audio/V06.mp3",
+   "sha256": "d26efafdef0b28e6e4b141fcad6e30bafb91e5d28ae9f1046e4fd8dc3fbfa3c4",
+   "bytes": 239523,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "FvikV6Bcz32GYAf9S4bH"
+  },
+  {
+   "path": "audio/V07.mp3",
+   "sha256": "3ca40f9ec117d67a5d6794209ee00306485ab1e2afcd6499e51b57c6a34fd83c",
+   "bytes": 210266,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "vrrHzw80zQ4sphhDQv3t"
+  },
+  {
+   "path": "audio/V08.mp3",
+   "sha256": "3f698d68462d8a7611217fad1191efc56ac4c3ad2a687f54f1fbc044487cf689",
+   "bytes": 206504,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "6I2U4HW7ETWQszyMsIHg"
+  },
+  {
+   "path": "audio/V09.mp3",
+   "sha256": "cce065207abba78ae8ad82fd1f09aab645977513e5c76b42dd767e1c84259056",
+   "bytes": 183516,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "HPwosLtFkwfM3JgrtZAP"
+  },
+  {
+   "path": "audio/V10.mp3",
+   "sha256": "40d95e0a0d1e37d9c2c577b131fc6068e2c31cfb32c6937da8f78a17f9f919b7",
+   "bytes": 321443,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "JmTAvJ94gybv3pCXa5ZC"
+  },
+  {
+   "path": "audio/V11.mp3",
+   "sha256": "58b29b702866007a5927105b6136d7a175a0193f4f3c57a4966d2d1bf667290a",
+   "bytes": 217789,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "GcvIUL8dRfLxbF4jAPJv"
+  },
+  {
+   "path": "audio/V12.mp3",
+   "sha256": "110de4001c480184d1dc246b18aaa27eb5dd8371eac0630bc2b98cb79409f2db",
+   "bytes": 229492,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "kP51oy740tflDrdNHzMC"
+  },
+  {
+   "path": "audio/V13.mp3",
+   "sha256": "f1ff28b0908aee247e3462fdf5a11d8e1e8df8a553e0611cc459702172074403",
+   "bytes": 179337,
+   "stage": "narration",
+   "processor": "ElevenLabs p-el-tts",
+   "world": "trainedAlgorithmicMedia",
+   "job": "BXaz3VfEiefmrol5XxlX"
+  },
+  {
+   "path": "audio/lines.json",
+   "sha256": "5667c483213d21b21a3eb61e7ab908b0464ab419c35311507aca72bd569617fe",
+   "bytes": 32233,
+   "stage": "record"
+  },
+  {
+   "path": "music/music-180s.mp3",
+   "sha256": "97c23bbfb8bdfb59193f1bd3ea0603c0fc447c9fdbcb2cfb8f6923fc3a043c5a",
+   "bytes": 4338322,
+   "stage": "music",
+   "processor": "ElevenLabs p-el-music",
+   "world": "trainedAlgorithmicMedia",
+   "job": "9LE723s7hsWpZu71whG7"
+  },
+  {
+   "path": "music/music.json",
+   "sha256": "93a00a7e4b2ec16d646af61cdedac77fe8a7d78d729381ce7307bae7e2908518",
+   "bytes": 502,
+   "stage": "record"
+  },
+  {
+   "path": "work/v0.1/README.md",
+   "sha256": "7a9a03c1d230ddd492762eeccfbd766ea7a42c884548e013bb4338dac8840005",
+   "bytes": 434,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/build_timeline.py",
+   "sha256": "d9a8d6cfd5b729b0d938ec2b64a80317678e6609e7079c2aeaf8522ae074c7a6",
+   "bytes": 3161,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/classify.py",
+   "sha256": "f0da7954a011cf9f2ba670b8c3dc9fffedd51b1bc21c03be54b954dbdd2ead40",
+   "bytes": 2426,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/control.js",
+   "sha256": "030a2d91348b201d2e1fe746242af3cb14f491f6cceecbf4d37354f72c40b28a",
+   "bytes": 1637,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/holds.json",
+   "sha256": "70faa8c5b05a79c79aa8c740a271a0996efa4f3ca0bb03a0a71231f9261f7a95",
+   "bytes": 177,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/mix15.py",
+   "sha256": "8b83551ff514b11e8bd9d56d601db350ad8293adc1b6ee89f64cb51fb266a1d2",
+   "bytes": 1212,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/ocr.py",
+   "sha256": "d8c756e18a50943d7ac752ad4bd52dabfd641c22a117c0cd5be0f0863d90f144",
+   "bytes": 4294,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/optsL.json",
+   "sha256": "df7646a2ce17a6dfe8d8c0eaa7cb7920fea3b6b6b23c57419490c6aab6d20bd5",
+   "bytes": 82,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/optsP.json",
+   "sha256": "df7646a2ce17a6dfe8d8c0eaa7cb7920fea3b6b6b23c57419490c6aab6d20bd5",
+   "bytes": 82,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/r27.html",
+   "sha256": "dde1ea4f4a65c5afe62a702e76ce98d81604c948d95ec6233d037d46f7951932",
+   "bytes": 28384,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/render.js",
+   "sha256": "92f9fcd177feebde8be19e6cb6523763aa839bd0984dc5237b8861328fe7657c",
+   "bytes": 1886,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/run.sh",
+   "sha256": "a64217c6591055bdb898fd8de9233a9d7d14dfba16a29594cdeaba8ef4ea4ff5",
+   "bytes": 1159,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/script.md",
+   "sha256": "f959f8b3c7f4697e0d128bff0eb566030bddeb5ecad10b0897451a6a308bd935",
+   "bytes": 2335,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/timeline.json",
+   "sha256": "b471c11298c1f286e0b23ad7bf8eebf93fb1bb98539c94c45a3ce5f53a9febb4",
+   "bytes": 60135,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/words.json",
+   "sha256": "c47bfdd01d8836893cb2f33b0492491e53c6b9e16d0952217ec03451b19004cf",
+   "bytes": 16557,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/build/words_from_lines.py",
+   "sha256": "613050b4cc92014c79ad494b5860a5ed2e1ac39752dbe9c9eaaee7fdc1e7e942",
+   "bytes": 1371,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ingredients.sha256",
+   "sha256": "60b24abe53ed4f2cf9dfaf0c986271c426fa1eb921514d67968b173f3130135e",
+   "bytes": 3094,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/L/report.json",
+   "sha256": "ea5c8f8c8d0141c40eb372d5702ab945f44ae686f35045a9a8a627b23589e468",
+   "bytes": 18352,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/P/report.json",
+   "sha256": "ace9327d965799427b515529ddeca22826ac569f170b6d524c79e8f008c8f27d",
+   "bytes": 17532,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/classified.json",
+   "sha256": "98375a3bdacf9c42302b58e5d9af13276e85d8215b6021d8336ea31ae2d2ac0e",
+   "bytes": 117,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control-L.png",
+   "sha256": "49a33c55c2440ca905286dfe5013bb1737a41310dd5f5b1a0824d37d131d917f",
+   "bytes": 330859,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control-P.png",
+   "sha256": "f1f56e8b5fb08fb8f7a86e5f507bb8477a2884c1b86373ad959acfd77c3ccb36",
+   "bytes": 481392,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control2-L.png",
+   "sha256": "b11f7792e7e570d57ea441e2c8af57f35f710cec0d416c3712dfa313dbe2e233",
+   "bytes": 434072,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/control2-P.png",
+   "sha256": "0fc6e4f23570e2a9ac84075bcbaabc18a95b0237624e8a336d64f0a9d849b151",
+   "bytes": 394628,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/summaryL.txt",
+   "sha256": "12b4a86109982240e70934fcaec233f91d1e68b0fb54a540160f5c5668d5903f",
+   "bytes": 475,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/ocr/summaryP.txt",
+   "sha256": "252e50acb5f3f976de84b0159674859741c70eb377ee8f8697a8d9eef249e908",
+   "bytes": 423,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/provenance.md",
+   "sha256": "7d6922c9a497d942e9912b09b0ab9ff7f2936ed8ad7f4776d162a952978ba0f0",
+   "bytes": 7328,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-27-v0.1-L.mp4",
+   "sha256": "9209573850eeed6911d3ff9cb0b5cbfab6bc26d438477a79074e62074911f75f",
+   "bytes": 35717341,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-27-v0.1-P.mp4",
+   "sha256": "56b15204657dcecf5f30781db9865a3683a4748ac9bc7c1a9c7b22e05693a79a",
+   "bytes": 35541446,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-27-v0.1-thumb-L.jpg",
+   "sha256": "ebb6eb837a600151e67ca19ecda41d8774568edfe57a5499a4debd62e484bea2",
+   "bytes": 123484,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-27-v0.1-thumb-P.jpg",
+   "sha256": "5ea7629f89b7e6ca65d71441d7260fa0004ec7e2ac2dc5b9a1779734383d1b85",
+   "bytes": 112637,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-27-v0.1.srt",
+   "sha256": "dbccd00b5161f825fc5cf6cd02503fc35c3e0a2e888624c701930f8dafdc3dd0",
+   "bytes": 3769,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/rec-27-v0.1.vtt",
+   "sha256": "9521418c9c67727e6e4552be3ccf11224c9d8bfe8a4b4a3af20e39919d6ebc91",
+   "bytes": 3654,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/source/article.html",
+   "sha256": "c49894166ee5c5a24520396768894ee14081dd6b9344e8d0504e7e6d500f8af0",
+   "bytes": 51221,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/source/article.md",
+   "sha256": "d6dc98299ad15112e7544b7534822bdb2922915e2f624b0dd4316d93c8098f01",
+   "bytes": 20572,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/source/banner.jpg",
+   "sha256": "92be75babd258cd3b998d4ad6b52d0fccc87bbe8238706be080ad862981d7f56",
+   "bytes": 211950,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/source/hr-audit.webp",
+   "sha256": "22be08b30896518f5508bafc265973955c75b64022c48b607e0a0bf414690605",
+   "bytes": 47630,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/source/hr-collage.webp",
+   "sha256": "bb0142362628f1d248dd3ddb0daebb59f3daa365b81e7a3dedc012c7ea2d5a69",
+   "bytes": 273842,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/source/hr-doors.webp",
+   "sha256": "d06e8f234e47dd0de503fbec410bdad1c7d7c869ca9dc665adbe3abe416645cb",
+   "bytes": 66406,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v0.1/source/reach-audit.md",
+   "sha256": "620988e386b3682f2bebed232319b9ea76119d4d9cd23d77214e5a69dbbd5514",
+   "bytes": 5072,
+   "stage": "v0.1 build record"
+  },
+  {
+   "path": "work/v1.0/README.md",
+   "sha256": "f2364e69b0e5e1b97d6cd0fe5127fb977302f1748f4d1827c6f749c3cbf3ec40",
+   "bytes": 262,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/build_timeline.py",
+   "sha256": "d9a8d6cfd5b729b0d938ec2b64a80317678e6609e7079c2aeaf8522ae074c7a6",
+   "bytes": 3161,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/classify.py",
+   "sha256": "e420c31ae3ee970afebd212c656c9977a7261dffb7089aa2e3bea35d8b7a1d4d",
+   "bytes": 2591,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/control.js",
+   "sha256": "6d05ebf69a097c32acae86b8bb043672a69ad74ee68d66ace487529a4be7f92b",
+   "bytes": 1637,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/holds10.json",
+   "sha256": "11f1038a552779cdee79977d091f4ad10d2185c39e4cd6175a558132b345c978",
+   "bytes": 206,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/mix15.py",
+   "sha256": "8b83551ff514b11e8bd9d56d601db350ad8293adc1b6ee89f64cb51fb266a1d2",
+   "bytes": 1212,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/ocr.py",
+   "sha256": "d8c756e18a50943d7ac752ad4bd52dabfd641c22a117c0cd5be0f0863d90f144",
+   "bytes": 4294,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/optsL.json",
+   "sha256": "c6ebd352bc19633d8f9a1a85ebc0c9de551dff0d9a3c8b62cdc5d47bec046766",
+   "bytes": 123,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/optsP.json",
+   "sha256": "c6ebd352bc19633d8f9a1a85ebc0c9de551dff0d9a3c8b62cdc5d47bec046766",
+   "bytes": 123,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/r27.html",
+   "sha256": "b049691e2bc84088105c6eb02c1028e828252be824d403b9e04b60fdf4f40f5b",
+   "bytes": 28360,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/render.js",
+   "sha256": "92f9fcd177feebde8be19e6cb6523763aa839bd0984dc5237b8861328fe7657c",
+   "bytes": 1886,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/run10.sh",
+   "sha256": "0a5b1bda73fe3af5cc81dc8355baf1f4b88fac3b86db9d186fa31a1266d4bfea",
+   "bytes": 1159,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/script.md",
+   "sha256": "f959f8b3c7f4697e0d128bff0eb566030bddeb5ecad10b0897451a6a308bd935",
+   "bytes": 2335,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/timeline.json",
+   "sha256": "46e73d04d8c9bf2f004d24edc46a41bf88e6d52d9ec6a0adc0856f91b687926e",
+   "bytes": 60135,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/words.json",
+   "sha256": "c47bfdd01d8836893cb2f33b0492491e53c6b9e16d0952217ec03451b19004cf",
+   "bytes": 16557,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/build/words_from_lines.py",
+   "sha256": "613050b4cc92014c79ad494b5860a5ed2e1ac39752dbe9c9eaaee7fdc1e7e942",
+   "bytes": 1371,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ingredients.sha256",
+   "sha256": "cb9a24e0662ce91b3aa322bc3bb099e43acf815a101d467589bfe369a60a04fa",
+   "bytes": 3579,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/L/report.json",
+   "sha256": "c4688ad6f44216cccc16559b8198dcdd296661f05cd9340f125fa1d907ee4e23",
+   "bytes": 18466,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/P/report.json",
+   "sha256": "5709c8c15e27be2e6377d9cb4b32fbca05ff2cd184ab52871ff2f9007dd1c60d",
+   "bytes": 18373,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/classified.json",
+   "sha256": "f8649179da2ba65dd00588690b39544e9447cc8a5f17d2e5fe1d98311e0d8f05",
+   "bytes": 528,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/control-L.png",
+   "sha256": "1d2b5f3856bec52a5df72a1d7b0f847e86a11ca04d777cf2a6e2e11ff9381465",
+   "bytes": 432199,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/control-P.png",
+   "sha256": "de176a9a99e9b352904d4d5d68a81bd5cb713a0b0066fbddecb302e42f37fe25",
+   "bytes": 392434,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/ocr/summary.txt",
+   "sha256": "5234eee7e578d901a0fb694618cfd1ad552d90f4ce67dc03d9644a1bdda96efa",
+   "bytes": 216,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/post-brief.md",
+   "sha256": "28463fbe95672ff6048979caf3a0502e04911ff84bfc1c2a3090d78eff8d478c",
+   "bytes": 2912,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/provenance.md",
+   "sha256": "443229b6117d9dfb1f66b938ae5f2eeb879a577c16a77bebe14d2669e4f96cff",
+   "bytes": 8655,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-27-v1.0-L.mp4",
+   "sha256": "51958c30949cd2474ef82a44171fe3b22ed340db1bf0b42bab3b1c0851168879",
+   "bytes": 34110180,
+   "stage": "release v1.0"
+  },
+  {
+   "path": "work/v1.0/rec-27-v1.0-P.mp4",
+   "sha256": "bd3dc21cb2a053e00feac128740f11fa7e4623bb64d8e4ae88e1c2e1ed87edd5",
+   "bytes": 33885128,
+   "stage": "release v1.0"
+  },
+  {
+   "path": "work/v1.0/rec-27-v1.0-thumb-L.jpg",
+   "sha256": "c684d386ad6d0c67ae918012a5f57e4a87bafa69088e8e7a8f9ff7ea827cceae",
+   "bytes": 181327,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-27-v1.0-thumb-P.jpg",
+   "sha256": "a1a7d0511168d010e546e02902c2659945f810fed3a06ad3626e34c7686e56df",
+   "bytes": 161474,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-27-v1.0.srt",
+   "sha256": "dbccd00b5161f825fc5cf6cd02503fc35c3e0a2e888624c701930f8dafdc3dd0",
+   "bytes": 3769,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/rec-27-v1.0.vtt",
+   "sha256": "9521418c9c67727e6e4552be3ccf11224c9d8bfe8a4b4a3af20e39919d6ebc91",
+   "bytes": 3654,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/source/article.html",
+   "sha256": "c49894166ee5c5a24520396768894ee14081dd6b9344e8d0504e7e6d500f8af0",
+   "bytes": 51221,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/source/article.md",
+   "sha256": "d6dc98299ad15112e7544b7534822bdb2922915e2f624b0dd4316d93c8098f01",
+   "bytes": 20572,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/source/banner.jpg",
+   "sha256": "92be75babd258cd3b998d4ad6b52d0fccc87bbe8238706be080ad862981d7f56",
+   "bytes": 211950,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/source/hr-audit.webp",
+   "sha256": "22be08b30896518f5508bafc265973955c75b64022c48b607e0a0bf414690605",
+   "bytes": 47630,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/source/hr-collage.webp",
+   "sha256": "bb0142362628f1d248dd3ddb0daebb59f3daa365b81e7a3dedc012c7ea2d5a69",
+   "bytes": 273842,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/source/hr-doors.webp",
+   "sha256": "d06e8f234e47dd0de503fbec410bdad1c7d7c869ca9dc665adbe3abe416645cb",
+   "bytes": 66406,
+   "stage": "release v1.0 record"
+  },
+  {
+   "path": "work/v1.0/source/reach-audit.md",
+   "sha256": "620988e386b3682f2bebed232319b9ea76119d4d9cd23d77214e5a69dbbd5514",
+   "bytes": 5072,
+   "stage": "release v1.0 record"
+  }
+ ],
+ "not_signed": [
+  "Dinis's request and approval are his typed words, quoted verbatim, not signed with his own key",
+  "the article and its figures carry no credentials of their own; recorded by hash and version",
+  "the containers have no device identity",
+  "times come from session records, not a trusted time-stamp",
+  "processors are named by platform with an opaque id; no model names until Dinis decides"
+ ]
+}
